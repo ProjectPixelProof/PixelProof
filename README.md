@@ -25,10 +25,15 @@
 
 [▶ Watch Summary Video](https://projectpixelproof.github.io/#teaser)
 
-PixelProof uses coding agents to generate visual questions with answers that are checked
-automatically. Each agent writes a **world**: a renderer, a **forward program** that
-computes the answer from the scene specification, and an **inverse program** that
-recovers it from the pixels alone. A world is kept only if both agree on 72 scenes.
+Models improve fastest where answers can be checked automatically, as in math and code.
+Images have had no such check: a program can draw a picture and claim an answer, but
+nothing guarantees that answer is visible in the picture. PixelProof adds the missing
+check. Every question comes with a second program that must recover the answer from the
+pixels alone.
+
+1. A coding agent writes a question and the code that draws it.
+2. A second program must find the answer from the image alone.
+3. If both answers match, the question is kept.
 
 ![The generation loop: a coding agent, given instructions and past questions, writes a question world (sampler, renderer, forward program, inverse program) and submits it to the verifier. Python code checks that the forward and inverse answers agree, with no VLM judge. Matching worlds are kept as verified questions and the next episode builds on them; on a mismatch the agent fixes the world and resubmits.](docs/assets/generation-loop.png)
 
