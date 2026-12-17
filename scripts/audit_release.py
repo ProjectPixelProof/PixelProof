@@ -35,7 +35,7 @@ DIRECTORIES = {
 DOCUMENTATION_IMAGES = {
     "docs/assets/figure-1.png": "495689244d9785db005da4bac7c5ce013151c7e95a823a271ec38bf70cc90464",
     "docs/assets/generation-loop.png": "9eb16bc5b6eb1e4c83c181247cc7c3fbd1aeecc2134b79fe54be7925294bafc2",
-    "docs/assets/examples.png": "f83dc76bc1e35715f11ad76db82681629d8cfaa6af198f6772c099fe7d7205e8",
+    "docs/assets/examples.png": "3f9baeb8150396ba7cedd09a04ceeedecb566f212f8514dbdbbfcac98fbb17f4",
 }
 SKIP_PARTS = {"__pycache__", ".pytest_cache", ".ruff_cache"}
 

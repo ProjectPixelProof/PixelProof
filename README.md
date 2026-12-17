@@ -34,7 +34,7 @@ recovers it from the pixels alone. A world is kept only if both agree on 72 scen
 
 ### Example generated questions
 
-![Eight generated questions with their verified answers: counting guitar strings, tracing a winding cable, following a maze path, water depth after removing a column, finding the cell that holds an island together, matching a rotated and flipped glyph, rerouting a ball, and locating a steering wheel.](docs/assets/examples.png)
+![Eight generated questions with their verified answers: counting guitar strings, tracing a winding cable, following a maze path, water depth after removing a column, finding the cell that holds an island together, matching a rotated and flipped glyph, rerouting a ball, and comparing the lengths of two routes.](docs/assets/examples.png)
 
 ## Experiments
 
