@@ -21,10 +21,11 @@ suffixes (joined with ``::``) or as a plain ``example_ids`` list.
 ``prepare`` downloads the questions and images the split files use into a
 local cache once:
 
-    python -m pixelproof_sft.data prepare --dataset <hf-dataset-id>
+    python -m pixelproof_sft.data prepare
 
-``--dataset`` names the section-1 question dataset. Section-3 questions are
-always fetched from PixelProof/PixelProof-Difficulty-Feedback, and the images
+Section-1 questions come from taesiri/BlindLoop-Generations (``--dataset`` and
+``--revision`` point at another copy), section-3 questions from
+PixelProof/PixelProof-Difficulty-Feedback, and the images
 of external sources from their original datasets. Each image is
 written once (named by its SHA-256) and the rest of each record goes to
 ``<pool>.jsonl``. Training and evaluation then read records from the cache
@@ -42,8 +43,8 @@ DEFAULT_POOL_DIR = RQ4_DIR / "data" / "pool"
 POOLS = {
     "section1": {
         "index": "tasks.json",
-        "dataset": None,  # passed with --dataset
-        "revision": None,
+        "dataset": "taesiri/BlindLoop-Generations",
+        "revision": "552fe9a435034e23b9c0d6d77076a2f97c308207",
         "configs": [("section1_all", "train")],
     },
     "section3": {
@@ -105,7 +106,7 @@ def load_pool(pool_dir: str | Path = DEFAULT_POOL_DIR) -> dict[str, dict]:
     if not files:
         raise SystemExit(
             f"no question cache in {pool_dir} - run `python -m pixelproof_sft.data prepare "
-            f"--dataset <hf-dataset-id>` first")
+            f"` first")
     pool = {}
     for path in files:
         with open(path) as f:
@@ -208,11 +209,9 @@ def prepare(dataset: str | None, revision: str | None, out_dir: Path,
     for name, ids in wanted.items():
         if name == "external" or not ids:
             continue
-        source = POOLS[name]["dataset"] or dataset
-        if source is None:
-            print(f"{name}: skipped {len(ids)} questions - pass --dataset to download them")
-            continue
-        rev = POOLS[name]["revision"] if POOLS[name]["dataset"] else revision
+        source, rev = POOLS[name]["dataset"], POOLS[name]["revision"]
+        if name == "section1" and dataset:
+            source, rev = dataset, revision
         print(f"{name}: {len(ids)} questions from {source}")
         prepare_pool(name, source, rev, ids, out_dir)
 
@@ -223,7 +222,8 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("prepare", help="download the questions used by the split files")
     p.add_argument("--dataset", default=None,
-                   help="Hugging Face dataset id of the section-1 question pool")
+                   help="another copy of the section-1 questions (default: "
+                        "taesiri/BlindLoop-Generations at the revision used for the paper)")
     p.add_argument("--revision", default=None,
                    help="revision (commit) of --dataset to pin")
     p.add_argument("--out", default=str(DEFAULT_POOL_DIR))

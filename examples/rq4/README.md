@@ -42,19 +42,20 @@ All `run.sh` paths below are relative to `examples/rq4`.
 
 ## Prepare the questions
 
-The questions and images are downloaded once from the Hugging Face Hub. Pass the id of
-the generated-question dataset with `--dataset`; the `section3_*` splits always use the
-public [PixelProof-Difficulty-Feedback](https://huggingface.co/datasets/PixelProof/PixelProof-Difficulty-Feedback)
-dataset:
+The questions and images are downloaded once from the Hugging Face Hub, from the public
+[BlindLoop-Generations](https://huggingface.co/datasets/taesiri/BlindLoop-Generations)
+(the generated questions) and
+[PixelProof-Difficulty-Feedback](https://huggingface.co/datasets/PixelProof/PixelProof-Difficulty-Feedback)
+(for the `section3_*` splits) datasets, each pinned to the version used in the paper:
 
 ```bash
-uv run --extra finetune bash examples/rq4/run.sh prepare --dataset <hf-dataset-id>
+uv run --extra finetune bash examples/rq4/run.sh prepare
 ```
 
-This keeps only the questions the split files use (29,442 from `--dataset` and 79,419
-section-3 questions) and writes them to `examples/rq4/data/pool/`, which git ignores. Add
-`--revision <commit>` to pin a version of `--dataset`. Without `--dataset`, only the
-section-3 questions are downloaded.
+This keeps only the questions the split files use (29,442 generated and 79,419 section-3
+questions) and writes them to `examples/rq4/data/pool/`, which git ignores. Reading the
+generated questions means downloading the whole `section1_all` configuration once, which
+takes a while.
 
 The `baseline_*` splits also fetch images from the original datasets: VLMs Are Blind,
 VLMs Are Biased (v1), AlgoPuzzleVQA, Multi-modal Self-Instruct (about 3 GB) and

@@ -2,7 +2,7 @@
 # Fine-tuning experiment (paper §4.7): prepare data, train, evaluate, run and score benchmarks.
 # Run from anywhere; paths are relative to examples/rq4. See README.md for the full walkthrough.
 #
-#   ./run.sh prepare --dataset <hf-dataset-id> [--revision <sha>]
+#   ./run.sh prepare [--dataset <hf-dataset-id> --revision <sha>]
 #   ./run.sh train   --config configs/train_gemma4_12b.yaml --prompt-config configs/prompt_gemma4.yaml [overrides]
 #   ./run.sh eval    --split splits/main_seed42.json --base <model> [--adapter <dir>] --prompt-config <yaml> --out <jsonl>
 #   ./run.sh bench   <base-model> <adapter-dir|none> <results-dir> <prefix> [benchmark ...]
