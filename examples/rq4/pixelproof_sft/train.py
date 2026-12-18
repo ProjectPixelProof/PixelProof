@@ -219,7 +219,10 @@ def main() -> None:
     )
 
     set_seed(cfg["training"]["seed"])
-    processor = AutoProcessor.from_pretrained(cfg["model"]["id"])
+    # model.max_pixels (optional, Qwen-VL processors) caps the image size, as for Qwen2.5-VL-7B
+    processor = AutoProcessor.from_pretrained(
+        cfg["model"]["id"],
+        **({"max_pixels": cfg["model"]["max_pixels"]} if cfg["model"].get("max_pixels") else {}))
     if processor.tokenizer.pad_token is None:
         processor.tokenizer.pad_token = processor.tokenizer.eos_token
     processor.tokenizer.padding_side = "right"

@@ -1,19 +1,44 @@
 """Shared model-loading + batched-generation helpers for the external
 benchmark scripts. Mirrors the load/generate pattern in evaluate.py so
 benchmark results are produced the same way as the held-out evaluation.
+
+BENCH_BACKEND=vilasr swaps in ViLaSR inference behind the same two functions, so every
+benchmark script and grader runs unchanged on a ViLaSR or GRPO checkpoint (--base = the
+checkpoint path, no adapter). The grader then sees the content of the model's final <answer>
+tag. Run it in the ViLaSR environment with VILASR_DIR pointing at a ViLaSR checkout with
+../../grpo/vilasr_pixelproof.patch applied (see README.md). Optional: VILASR_MODE (tools or
+text, default tools), VILASR_MAX_PIXELS (default 802816), VILASR_TEMPERATURE (default 0.75,
+ViLaSR's own evaluation setting).
 """
 
 import os
+import sys
 import time
 
 import torch
 from PIL import Image
 from transformers import AutoModelForImageTextToText, AutoProcessor, set_seed
 
+BACKEND = os.environ.get("BENCH_BACKEND", "hf")
 _GEN_CALLS = [0]  # per-batch counter so each sampled batch gets its own seed (GEN_SAMPLING)
 
 
+def _load_vilasr(base: str, adapter: str | None, seed: int):
+    if adapter:
+        raise ValueError("BENCH_BACKEND=vilasr takes a merged checkpoint as --base, not an adapter")
+    sys.path.insert(0, os.environ["VILASR_DIR"])
+    from eval.vilasr_backend import ViLaSRBackend
+    set_seed(seed)
+    mode = os.environ.get("VILASR_MODE", "tools")
+    print(f"loading ViLaSR backend ({mode} mode) from {base} ...")
+    return ViLaSRBackend(base, mode=mode,
+                         max_pixels=int(os.environ.get("VILASR_MAX_PIXELS", 802816)),
+                         temperature=float(os.environ.get("VILASR_TEMPERATURE", 0.75)))
+
+
 def load_model_and_processor(base: str, adapter: str | None, seed: int = 42):
+    if BACKEND == "vilasr":
+        return _load_vilasr(base, adapter, seed), None
     set_seed(seed)
     # HF_MAX_PIXELS (optional, Qwen-VL processors): cap image size, e.g. 401408
     max_pixels = os.environ.get("HF_MAX_PIXELS")
@@ -57,6 +82,14 @@ def generate_batch(model, processor, images: list[Image.Image], prompts: list[st
     anywhere in a row's own span is reliable regardless of what the rest of
     the batch is doing). Existing callers that don't pass this keep getting
     a plain list[str] back, unchanged."""
+    if BACKEND == "vilasr":
+        # prefills, max_new_tokens and chat kwargs don't apply to ViLaSR's own loop;
+        # hit_limit = the model never produced a final <answer> tag
+        outs = model.generate(images, prompts)
+        decoded = [o["answer"] for o in outs]
+        if not return_hit_limit:
+            return decoded
+        return decoded, ["<answer>" not in o["response"] for o in outs]
     convs = []
     for img, prompt, prefill in zip(images, prompts, prefills or [None] * len(images)):
         conv = [{"role": "user", "content": [

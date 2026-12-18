@@ -1,0 +1,583 @@
+diff --git a/eval/eval_pixelproof_textmode.py b/eval/eval_pixelproof_textmode.py
+new file mode 100644
+index 0000000..4c04a24
+--- /dev/null
++++ b/eval/eval_pixelproof_textmode.py
+@@ -0,0 +1,55 @@
++"""Evaluate a ViLaSR checkpoint on the PixelProof held-out set in text-only mode: no drawing
++tools, one generation per question, using the same text-only prompt as text-only GRPO
++(VILASR_PROMPT_MODE=text). Control for "does the drawing loop help on PixelProof?".
++
++Writes results.jsonl rows in eval/infer.py's format (input row + model_output +
++conversations), so pixelproof_sft.vilasr_grade grades it like the drawing-mode evals.
++
++Usage: python eval/eval_pixelproof_textmode.py --model CKPT --input pixelproof.json \
++         --out-dir DIR [--seed 1] [--max-pixels 401408] [--temperature 0.75] [--list-options]
++
++--list-options appends the answer options to each question (as the direct-answer eval prompt
++does), so the model is told the <answer> must be exactly one of them.
++"""
++import argparse
++import json
++import os
++
++from PIL import Image
++
++from eval.vilasr_backend import ViLaSRBackend
++
++
++def main() -> None:
++    ap = argparse.ArgumentParser(description=__doc__)
++    ap.add_argument("--model", required=True)
++    ap.add_argument("--input", required=True)
++    ap.add_argument("--out-dir", required=True)
++    ap.add_argument("--seed", type=int, default=0)
++    ap.add_argument("--max-pixels", type=int, default=401408)
++    ap.add_argument("--temperature", type=float, default=0.75)
++    ap.add_argument("--batch-size", type=int, default=128)
++    ap.add_argument("--list-options", action="store_true",
++                    help="append 'Inside <answer>, write only one of these options: ...' to each question")
++    args = ap.parse_args()
++
++    rows = json.load(open(args.input))
++    os.makedirs(args.out_dir, exist_ok=True)
++    backend = ViLaSRBackend(args.model, mode="text", max_pixels=args.max_pixels,
++                            temperature=args.temperature, seed=args.seed)
++    with open(os.path.join(args.out_dir, "results.jsonl"), "w") as f:
++        for i in range(0, len(rows), args.batch_size):
++            batch = rows[i:i + args.batch_size]
++            images = [Image.open(r["image_path"][0]).convert("RGB") for r in batch]
++            questions = [r["question"] + (f"\nInside <answer>, write only one of these options: {', '.join(r['candidates'])}."
++                                          if args.list_options else "") for r in batch]
++            outs = backend.generate(images, questions)
++            for r, o in zip(batch, outs):
++                f.write(json.dumps(dict(r, model_output=o["response"],
++                                        conversations=[{"role": "assistant", "content": o["response"]}])) + "\n")
++            f.flush()
++            print(f"{min(i + args.batch_size, len(rows))}/{len(rows)}", flush=True)
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/eval/evaluate.py b/eval/evaluate.py
+index 51313ea..391cc31 100644
+--- a/eval/evaluate.py
++++ b/eval/evaluate.py
+@@ -72,6 +72,12 @@ def compute_vci_score(output_ans, gt_ans):
+ def parse_instruction(instruction):
+     return {k: float(v) for k, v in [item.split(":") for item in instruction.split(",")]}
+ 
++def normalize_pixelproof_answer(text):
++    """PixelProof answers are short option texts ("purple", "6", "yes"): compare
++    case-insensitively, ignoring surrounding whitespace, quotes and punctuation."""
++    return re.sub(r"^[\s\"'`*(\[]+|[\s\"'`*)\].,!:;]+$", "", str(text)).lower()
++
++
+ def reward_fn(model_output, gt_ans, question_type):
+     output_ans = extract_answer(model_output)
+     gt_ans = extract_answer(gt_ans)
+@@ -94,6 +100,8 @@ def reward_fn(model_output, gt_ans, question_type):
+             return 0.0
+         mra = mean_relative_accuracy(out_number, gt_number)
+         return mra
++    elif question_type == "pixelproof":
++        return 1.0 if normalize_pixelproof_answer(output_ans) == normalize_pixelproof_answer(gt_ans) else 0.0
+     elif question_type == "vci":
+         return compute_vci_score(output_ans, gt_ans)
+     else:
+diff --git a/eval/infer.py b/eval/infer.py
+index b5f47ea..187f5b5 100644
+--- a/eval/infer.py
++++ b/eval/infer.py
+@@ -96,6 +96,7 @@ TYPE_TEMPLATE = {
+     "regression":  '\nPlease answer the question using a single word or phrase (e.g., 42 or 3.14).', # " Please provide the numerical value (e.g., 42 or 3.14) within the <answer> </answer> tags."
+     "numerical": '\nPlease answer the question using a single word or phrase (e.g., 42 or 3.14).',      # same as regression  
+     "vci": "",                                                                                          # for spar-bench
++    "pixelproof": "",  # question already carries its own answer instruction
+ }
+ 
+ from dataclasses import dataclass
+@@ -569,7 +570,10 @@ def eval_model(args):
+             tensor_parallel_size=torch.cuda.device_count(),
+             limit_mm_per_prompt={"image": 62, "video": 10},
+             gpu_memory_utilization=0.85,                   # default 0.9
+-            enable_prefix_caching=True                     # cache
++            enable_prefix_caching=True,                    # cache
++            # sampling is T=0.75; vLLM's default engine seed is fixed, so repeated evals of the
++            # same checkpoint would be identical. VILASR_EVAL_SEED gives independent repeats.
++            seed=int(os.environ.get("VILASR_EVAL_SEED", 0)),
+           )
+     processor = AutoProcessor.from_pretrained(model_path)
+     sampling_params = SamplingParams(
+@@ -631,7 +635,7 @@ def eval_model(args):
+                     "content": image_messages,
+                 }
+             ]       
+-        elif args.dataset in ["maze", "SpatialEval_spatialreal",]:
++        elif args.dataset in ["maze", "SpatialEval_spatialreal", "pixelproof"]:
+             prompt =  x["question"]
+             if x['problem_type'] == 'multiple choice' and 'options' in x:
+                 prompt = prompt + '\n' +  '\n'.join(x['options'])
+@@ -766,7 +770,7 @@ def eval_model(args):
+                                 current_image_num += 1
+                 if args.dataset in ["vsi_bench"]:
+                     assert current_image_num == args.max_frames, f"wrong image number: {current_image_num} != {args.max_frames}"
+-                elif args.dataset in ["maze", "SpatialEval_spatialreal"]:
++                elif args.dataset in ["maze", "SpatialEval_spatialreal", "pixelproof"]:
+                     assert current_image_num == 1, f"wrong image number: {current_image_num}"
+                 image_num.append(current_image_num)
+             image_inputs, video_inputs, video_kwargs = process_vision_info(batch_messages, return_video_kwargs=True)
+diff --git a/eval/vilasr_backend.py b/eval/vilasr_backend.py
+new file mode 100644
+index 0000000..40a9491
+--- /dev/null
++++ b/eval/vilasr_backend.py
+@@ -0,0 +1,90 @@
++"""ViLaSR inference on arbitrary (image, question) records.
++
++Wraps eval/infer.py's multi-turn loop (think -> draw -> observe, up to 10 model
++calls) so ViLaSR checkpoints can be scored with another benchmark's own
++prompts and graders: the question text is passed through unchanged (no
++ViLaSR answer-type suffix), and the content of the final <answer>...</answer>
++is returned as the model's answer.
++
++mode="tools": ViLaSR's system prompt and drawing loop (how ViLaSR is evaluated).
++mode="text":  single generation with the text-only prompt used for text-only
++              GRPO (verl/utils/dataset_multimodal.py, VILASR_PROMPT_MODE=text).
++
++Run inside the ViLaSR eval environment (vLLM 0.7.3) with the repo root on PYTHONPATH.
++"""
++
++import re
++
++import torch
++from qwen_vl_utils import process_vision_info
++from transformers import AutoProcessor, AutoTokenizer
++from vllm import LLM, SamplingParams
++
++from eval.infer import PROMPT_TEMPLATE, SYSTEM_PROMPT, multi_turn_generate
++from verl.utils.dataset_multimodal import TEXT_PROMPT_TEMPLATE, TEXT_SYSTEM_PROMPT
++
++ANSWER_RE = re.compile(r"<answer>\s*(.*?)\s*</answer>", re.DOTALL)
++
++
++class ViLaSRBackend:
++    def __init__(self, model_path: str, mode: str = "tools", max_pixels: int = 448 * 28 * 28,
++                 temperature: float = 0.75, top_p: float = 0.9, max_tokens: int = 16384,
++                 gpu_memory_utilization: float = 0.85, seed: int = 0):
++        assert mode in ("tools", "text"), mode
++        self.mode, self.max_pixels = mode, max_pixels
++        # same engine/sampling settings as eval/infer.py (ViLaSR's reported eval uses T=0.75)
++        self.llm = LLM(model=model_path, dtype="bfloat16",
++                       tensor_parallel_size=torch.cuda.device_count(),
++                       limit_mm_per_prompt={"image": 62, "video": 10},
++                       gpu_memory_utilization=gpu_memory_utilization, enable_prefix_caching=True,
++                       seed=seed)  # vLLM's engine seed; vary it for independent sampled repeats
++        self.sampling_params = SamplingParams(temperature=temperature, top_p=top_p,
++                                              max_tokens=max_tokens, stop_token_ids=[])
++        self.processor = AutoProcessor.from_pretrained(model_path)
++        self.tokenizer = AutoTokenizer.from_pretrained(model_path)
++        self.tokenizer.padding_side = "left"
++        self.processor.tokenizer = self.tokenizer
++
++    def _message(self, image, question: str) -> list[dict]:
++        # mirrors infer.py's single-image branch ("maze"/"SpatialEval"), minus the answer-type suffix
++        text = question + "\nThe index of the given image is 1."
++        if self.mode == "text":
++            system, template = TEXT_SYSTEM_PROMPT, TEXT_PROMPT_TEMPLATE
++        else:
++            system, template = SYSTEM_PROMPT, PROMPT_TEMPLATE
++        width, height = process_vision_info([[{"role": "user", "content": [
++            {"type": "image", "image": image, "max_pixels": self.max_pixels}]}]])[0][0].size
++        return [
++            {"role": "system", "content": system.format(width=width, height=height)},
++            {"role": "user", "content": [
++                {"type": "image", "image": image, "max_pixels": self.max_pixels},
++                {"type": "text", "text": template.format(question=text)},
++            ]},
++        ]
++
++    def generate(self, images: list, questions: list[str]) -> list[dict]:
++        """Returns one dict per record: answer (text inside the last <answer> tag, or
++        the last assistant turn if there is none), response (all assistant turns), n_turns."""
++        msgs = [self._message(img, q) for img, q in zip(images, questions)]
++        image_inputs, _, _ = process_vision_info(msgs, return_video_kwargs=True)
++        llm_inputs = []
++        for msg, img in zip(msgs, image_inputs):
++            prompt = self.processor.apply_chat_template(msg, tokenize=False, add_generation_prompt=True)
++            llm_inputs.append({"prompt": prompt,
++                               "prompt_token_ids": self.tokenizer.encode(prompt, add_special_tokens=False),
++                               "multi_modal_data": {"image": [img]}, "grid_size": None})
++        sequences = multi_turn_generate(self.llm, self.tokenizer, vllm_inputs=llm_inputs,
++                                        sampling_params=self.sampling_params, save_dir=None,
++                                        max_num_steps=1 if self.mode == "text" else 10)
++        out = []
++        for seq, inp in zip(sequences, llm_inputs):
++            # multi_turn_generate restarts from the decoded prompt ids, so strip that exact prefix
++            prefix = self.tokenizer.decode(inp["prompt_token_ids"], skip_special_tokens=False)
++            assert seq.startswith(prefix), "generated sequence does not start with its prompt"
++            response = seq[len(prefix):]
++            turns = [t.split("<|im_end|>")[0] for t in response.split("<|im_start|>assistant\n")]
++            m = ANSWER_RE.findall(response)
++            answer = m[-1].strip() if m else turns[-1].replace(self.tokenizer.eos_token, "").strip()
++            out.append({"answer": answer, "response": response,
++                        "n_turns": response.count("<|im_start|>assistant") + 1})
++        return out
+diff --git a/train/rl/train_grpo_pixelproof.sh b/train/rl/train_grpo_pixelproof.sh
+new file mode 100755
+index 0000000..dbfc2ba
+--- /dev/null
++++ b/train/rl/train_grpo_pixelproof.sh
+@@ -0,0 +1,105 @@
++#!/bin/bash
++# GRPO on PixelProof with ViLaSR's trainer (bundled EasyR1/verl), adapted from train_grpo.sh.
++# Three modes, same data/reward/optimizer:
++#   MODE=text   plain reasoning, no drawing tools: one generation per rollout
++#               (num_llm_calls_available=1, VILASR_PROMPT_MODE=text). Start from the base
++#               Qwen2.5-VL-7B-Instruct.
++#   MODE=direct one-word answers (prompt matches the direct-answer eval), accuracy-only reward,
++#               32-token responses. Start from the base Qwen2.5-VL-7B-Instruct.
++#   MODE=tools  ViLaSR's think -> draw -> observe loop (up to 10 tool calls). Start from a
++#               checkpoint that already knows the drawing format (ViLaSR stage-2 / cold-start).
++# Data: pixelproof_sft.vilasr_data (PixelProof repo) -> pixelproof_train.jsonl with
++# question_type "pixelproof" (reward = normalized exact match of the <answer> text).
++#
++# Required env: MODE, MODEL, DATA_DIR, SAVE_DIR
++# Optional env: NGPU (default 8), ROLLOUT_BS / UPDATE_BS (default 32/16 on 8 GPUs, 24/12 on 6,
++#   16/8 on 4), MAX_PIXELS (default 802816 = 1024*28*28, ~896x896: PixelProof images are
++#   median ~550x550 and ViLaSR's 200704 cap would downscale 86% of them), MAX_STEPS, RESUME,
++#   SAVE_FREQ (default 50), EXP_NAME.
++# 40GB GPUs (written for 80GB A100s): OFFLOAD=1 moves actor params + optimizer state to CPU
++#   (needs ~150GB host RAM per node), ROLLOUT_TP=4 splits the vLLM engine over 4 GPUs,
++#   GPU_MEM_UTIL (vLLM share, default 0.35), RESP_LEN (max response tokens, default 4096
++#   text / 13312 tools) and MAX_PIXELS can be lowered further if the smoke test OOMs.
++#   ULYSSES_SP (actor sequence parallelism) does NOT work for Qwen2.5-VL in this verl: the
++#   rmpad path asserts on its 3-D mrope position_ids (verl/utils/ulysses.py:285), so leave it
++#   unset; shorten RESP_LEN / MAX_PIXELS instead.
++# Run from the repo root inside the RL environment, e.g.
++#   MODE=text MODEL=Qwen/Qwen2.5-VL-7B-Instruct DATA_DIR=/data/pixelproof_vilasr \
++#   SAVE_DIR=/ckpt/pp_text NGPU=8 bash train/rl/train_grpo_pixelproof.sh
++set -euo pipefail
++: "${MODE:?text|direct|tools}" "${MODEL:?}" "${DATA_DIR:?}" "${SAVE_DIR:?}"
++NGPU=${NGPU:-8}
++case "$NGPU" in
++  8) DEF_RB=32; DEF_UB=16 ;;
++  6) DEF_RB=24; DEF_UB=12 ;;
++  4) DEF_RB=16; DEF_UB=8 ;;
++  *) DEF_RB=$((NGPU * 4)); DEF_UB=$((NGPU * 2)) ;;
++esac
++ROLLOUT_BS=${ROLLOUT_BS:-$DEF_RB}; UPDATE_BS=${UPDATE_BS:-$DEF_UB}
++MAX_PIXELS=${MAX_PIXELS:-802816}
++ROLLOUT_TP=${ROLLOUT_TP:-2}; GPU_MEM_UTIL=${GPU_MEM_UTIL:-0.35}
++# cap vLLM's per-image size at the data's max_pixels (see vllm_rollout_spmd_video.py)
++export VILASR_ROLLOUT_MAX_PIXELS=$MAX_PIXELS
++# worker registration wait in seconds (verl default 120; slow on CPU-starved shared machines)
++export VILASR_REGISTER_TIMEOUT=${REGISTER_TIMEOUT:-600}
++# torch.distributed collective timeout in seconds (torch default 600; model load on rank 0 can be slower)
++export VILASR_DIST_TIMEOUT=${DIST_TIMEOUT:-1800}
++# skip the end-of-training validation (a full 10-turn rollout of the test set); checkpoints are
++# evaluated separately with eval/infer.py. FINAL_VAL=1 to keep it.
++[ "${FINAL_VAL:-0}" = 1 ] || export VILASR_SKIP_FINAL_VAL=1
++EXP_NAME=${EXP_NAME:-pixelproof_grpo_$MODE}
++
++if [ "$MODE" = text ]; then
++  export VILASR_PROMPT_MODE=text
++  # one generation, no tool execution; reasoning is short compared to multi-turn drawing
++  MODE_ARGS=(worker.rollout.num_llm_calls_available=1 data.max_response_length=${RESP_LEN:-4096})
++elif [ "$MODE" = direct ]; then
++  # one-word answers, accuracy-only reward (gcot.py); short cap so outputs can't run away
++  export VILASR_PROMPT_MODE=direct
++  MODE_ARGS=(worker.rollout.num_llm_calls_available=1 data.max_response_length=${RESP_LEN:-32})
++elif [ "$MODE" = tools ]; then
++  export VILASR_PROMPT_MODE=tools
++  MODE_ARGS=(worker.rollout.num_llm_calls_available=10 worker.rollout.limit_images=45
++             data.max_response_length=${RESP_LEN:-13312})
++else
++  echo "MODE must be text, direct or tools"; exit 1
++fi
++
++EXTRA=()
++[ -n "${MAX_STEPS:-}" ] && EXTRA+=(trainer.max_steps=$MAX_STEPS)
++[ -n "${RESUME:-}" ] && EXTRA+=(trainer.load_checkpoint_path=$RESUME)
++[ "${OFFLOAD:-0}" = 1 ] && EXTRA+=(worker.actor.offload.offload_params=true worker.actor.offload.offload_optimizer=true)
++[ -n "${ULYSSES_SP:-}" ] && EXTRA+=(worker.actor.ulysses_sequence_parallel_size=$ULYSSES_SP)
++
++export PYTHONPATH=$PWD${PYTHONPATH:+:$PYTHONPATH}
++# KEEP_EXPANDABLE_SEGMENTS=0 drops PyTorch's expandable_segments allocator setting (inherited
++# from ViLaSR's train_grpo.sh). With it on, vLLM's sleep-mode memory pool stays empty, so
++# "Sleep mode freed 0.00 GiB" after every rollout: vLLM keeps its gpu_memory_utilization share
++# (~14 GB on a 40 GB card) through log-prob and the actor update. Off -> that memory is released.
++if [ "${KEEP_EXPANDABLE_SEGMENTS:-1}" = 1 ]; then
++  export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
++else
++  unset PYTORCH_CUDA_ALLOC_CONF
++fi
++python3 -m verl.trainer.main \
++    config=train/rl/config_grpo.yaml \
++    data.train_files=$DATA_DIR/pixelproof_train.jsonl \
++    data.val_files=$DATA_DIR/pixelproof_test.jsonl \
++    data.max_pixels=$MAX_PIXELS \
++    data.rollout_batch_size=$ROLLOUT_BS \
++    worker.actor.global_batch_size=$UPDATE_BS \
++    algorithm.kl_coef=0.0 \
++    algorithm.disable_kl=true \
++    algorithm.use_kl_loss=false \
++    worker.actor.model.model_path=$MODEL \
++    worker.rollout.tensor_parallel_size=$ROLLOUT_TP \
++    worker.rollout.enable_chunked_prefill=false \
++    worker.rollout.gpu_memory_utilization=$GPU_MEM_UTIL \
++    worker.rollout.n=8 \
++    trainer.experiment_name=$EXP_NAME \
++    trainer.n_gpus_per_node=$NGPU \
++    trainer.nnodes=1 \
++    trainer.save_freq=${SAVE_FREQ:-50} \
++    trainer.save_limit=2 \
++    trainer.save_checkpoint_path=$SAVE_DIR \
++    "${MODE_ARGS[@]}" "${EXTRA[@]}"
+diff --git a/verl/single_controller/ray/base.py b/verl/single_controller/ray/base.py
+index e16fd63..bb5a0a8 100644
+--- a/verl/single_controller/ray/base.py
++++ b/verl/single_controller/ray/base.py
+@@ -300,7 +300,9 @@ class RayWorkerGroup(WorkerGroup):
+ 
+                 if rank == 0:
+                     register_center_actor = None
+-                    for _ in range(120):
++                    # seconds to wait for rank 0 to start and register; on a CPU-starved node,
++                    # process startup (torch/vllm imports) can exceed the original fixed 120 s
++                    for _ in range(int(os.environ.get("VILASR_REGISTER_TIMEOUT", 120))):
+                         if f"{self.name_prefix}_register_center" not in list_named_actors():
+                             time.sleep(1)
+                         else:
+diff --git a/verl/trainer/main.py b/verl/trainer/main.py
+index 1a2ef97..6172e8f 100644
+--- a/verl/trainer/main.py
++++ b/verl/trainer/main.py
+@@ -104,7 +104,17 @@ def main():
+ 
+     if not ray.is_initialized():
+         # this is for local ray cluster
+-        ray.init(runtime_env={"env_vars": {"TOKENIZERS_PARALLELISM": "true", "NCCL_DEBUG": "WARN"}})
++        ray.init(runtime_env={"env_vars": {"TOKENIZERS_PARALLELISM": "true", "NCCL_DEBUG": "WARN",
++                                           # text-only vs drawing-tool prompts (verl/utils/dataset_multimodal.py)
++                                           "VILASR_PROMPT_MODE": os.environ.get("VILASR_PROMPT_MODE", "tools"),
++                                           # vLLM per-image pixel cap (vllm_rollout_spmd_video.py); "" = unset
++                                           "VILASR_ROLLOUT_MAX_PIXELS": os.environ.get("VILASR_ROLLOUT_MAX_PIXELS", ""),
++                                           # worker registration wait (single_controller/ray/base.py)
++                                           "VILASR_REGISTER_TIMEOUT": os.environ.get("VILASR_REGISTER_TIMEOUT", "120"),
++                                           # torch.distributed collective timeout (workers/fsdp_workers.py)
++                                           "VILASR_DIST_TIMEOUT": os.environ.get("VILASR_DIST_TIMEOUT", "600"),
++                                           # skip the end-of-training validation pass (trainer/ray_trainer.py)
++                                           "VILASR_SKIP_FINAL_VAL": os.environ.get("VILASR_SKIP_FINAL_VAL", "0")}})
+ 
+     runner = Runner.remote()
+     ray.get(runner.run.remote(ppo_config))
+diff --git a/verl/trainer/ray_trainer.py b/verl/trainer/ray_trainer.py
+index fac9b20..54ebb0a 100644
+--- a/verl/trainer/ray_trainer.py
++++ b/verl/trainer/ray_trainer.py
+@@ -356,7 +356,8 @@ class RayPPOTrainer:
+             if "multi_modal_inputs" in test_batch.non_tensor_batch.keys():
+                 test_gen_batch = test_batch.pop(
+                     batch_keys=["input_ids", "attention_mask", "position_ids"],
+-                    non_tensor_batch_keys=["raw_prompt_ids", "multi_modal_data", "multi_modal_inputs"],
++                    # grid_size: the rollout pops it (as in the training path, which lists it too)
++                    non_tensor_batch_keys=["raw_prompt_ids", "multi_modal_data", "multi_modal_inputs", "grid_size"],
+                 )
+             else:
+                 test_gen_batch = test_batch.pop(
+@@ -693,8 +694,9 @@ class RayPPOTrainer:
+                 print("Logger.log: ", metrics, self.global_step)
+                 self.logger.log(data=metrics, step=self.global_step)
+ 
+-        # perform validation after training
+-        if self.val_reward_fn is not None:
++        # perform validation after training (VILASR_SKIP_FINAL_VAL=1 skips it, e.g. when checkpoints
++        # are evaluated separately; it rolls out the whole val set)
++        if self.val_reward_fn is not None and os.environ.get("VILASR_SKIP_FINAL_VAL", "0") != "1":
+             if (
+                 val_metrics is None
+                 or self.config.trainer.val_freq <= 0
+diff --git a/verl/utils/dataset_multimodal.py b/verl/utils/dataset_multimodal.py
+index 551e229..c460b5f 100644
+--- a/verl/utils/dataset_multimodal.py
++++ b/verl/utils/dataset_multimodal.py
+@@ -98,11 +98,33 @@ PROMPT_TEMPLATE = """
+ 
+ Begin your reasoning. After each tool use, critically evaluate the visualization and adjust if needed:
+ """
++
++# Text-only mode (VILASR_PROMPT_MODE=text, used with worker.rollout.num_llm_calls_available=1):
++# no drawing tools, one generation per rollout. The output structure is kept identical to
++# ViLaSR's final turn so gcot.format_reward applies unchanged.
++TEXT_SYSTEM_PROMPT = """You are a visual reasoning assistant. Look carefully at the image and reason step by step before answering.
++
++### Required Output Format:
++<think> [Your detailed reasoning process] </think> Action: Answer
++<answer> [Your final answer] </answer>"""
++
++TEXT_PROMPT_TEMPLATE = """
++### Question:
++{question}
++"""
++# One-word mode (VILASR_PROMPT_MODE=direct): no reasoning; the prompt matches the direct-answer
++# PixelProof eval (Qwen's default system prompt, question + "Respond with ONLY one word from these
++# options: ... Do not explain."), and gcot_compute_score rewards accuracy only.
++DIRECT_SYSTEM_PROMPT = "You are a helpful assistant."
++DIRECT_SUFFIX = "\nRespond with ONLY one word from these options: {options}. Do not explain."
++PROMPT_MODE = os.environ.get("VILASR_PROMPT_MODE", "tools")
++assert PROMPT_MODE in ("tools", "text", "direct"), PROMPT_MODE
+ TYPE_TEMPLATE = {
+     "multiple choice":  '\nAnswer with the option\'s letter from the given choices directly.',  #  " Please provide only the single option letter (e.g., A, B, C, D, etc.) within the <answer> </answer> tags.",
+     "numerical": " Please provide the numerical value (e.g., 42 or 3.14) within the <answer> </answer> tags.",
+     # "OCR": " Please transcribe text from the image/video clearly and provide your text answer within the <answer> </answer> tags.",
+     "free-form": '', # " Please provide your text answer within the <answer> </answer> tags.",
++    "pixelproof": '',  # PixelProof questions already end with their own instruction ("Answer red, green, or blue.")
+     "regression":  '\nPlease answer the question using a single word or phrase (e.g., 42 or 3.14).', # " Please provide the numerical value (e.g., 42 or 3.14) within the <answer> </answer> tags."
+     "numerical": '\nPlease answer the question using a single word or phrase (e.g., 42 or 3.14).'
+     # "subj": ''
+@@ -179,8 +201,8 @@ class RLHFDataset(Dataset, ImageProcessMixin):
+         self.image_key = image_key
+         self.max_prompt_length = max_prompt_length
+         self.truncation = truncation
+-        self.system_prompt = SYSTEM_PROMPT # system_prompt
+-        self.prompt_template = PROMPT_TEMPLATE
++        self.system_prompt = {"text": TEXT_SYSTEM_PROMPT, "direct": DIRECT_SYSTEM_PROMPT}.get(PROMPT_MODE, SYSTEM_PROMPT) # system_prompt
++        self.prompt_template = {"text": TEXT_PROMPT_TEMPLATE, "direct": "{question}"}.get(PROMPT_MODE, PROMPT_TEMPLATE)
+         self.type_template = TYPE_TEMPLATE
+         self.max_pixels = max_pixels
+         self.min_pixels = min_pixels
+@@ -267,7 +289,10 @@ class RLHFDataset(Dataset, ImageProcessMixin):
+         if item['question_type'] == 'multiple choice' and 'options' in item:
+             item['options'] = [op.strip() for op in item['options']]
+             prompt = prompt + '\n' +  '\n'.join(item['options'])
+-        prompt =  prompt + '\nThe index of the given image is 1.' + TYPE_TEMPLATE[item['question_type'].lower()]
++        if PROMPT_MODE == "direct":
++            prompt = prompt + DIRECT_SUFFIX.format(options=", ".join(item["candidates"]))
++        else:
++            prompt =  prompt + '\nThe index of the given image is 1.' + TYPE_TEMPLATE[item['question_type'].lower()]
+             
+         width, height = size
+         return [
+diff --git a/verl/utils/reward_score/gcot.py b/verl/utils/reward_score/gcot.py
+index b722e2d..21d373e 100644
+--- a/verl/utils/reward_score/gcot.py
++++ b/verl/utils/reward_score/gcot.py
+@@ -187,6 +187,12 @@ def parse_dialog(serialized_content):
+     return conversations
+ 
+ 
++def normalize_pixelproof_answer(text):
++    """PixelProof answers are short option texts ("purple", "6", "yes"): compare
++    case-insensitively, ignoring surrounding whitespace, quotes and punctuation."""
++    return re.sub(r"^[\s\"'`*(\[]+|[\s\"'`*)\].,!:;]+$", "", str(text)).lower()
++
++
+ def accuracy_reward(output, ground_truth, question_type):
+ 
+     def extract_answer(text):
+@@ -252,6 +258,8 @@ def accuracy_reward(output, ground_truth, question_type):
+         gt_ans = extract_answer(ground_truth)
+         if question_type == "multiple choice":
+             reward = 1.0 if output_ans.strip() == gt_ans.strip() else 0.0
++        elif question_type == "pixelproof":
++            reward = 1.0 if normalize_pixelproof_answer(output_ans) == normalize_pixelproof_answer(gt_ans) else 0.0
+         elif question_type in  ["regression", 'numerical']:
+             gt_number = normalize_number(gt_ans)
+             out_number = normalize_number(output_ans)
+@@ -279,6 +287,13 @@ def gcot_compute_score(predict_str: str, ground_truth: str, question_type: str,
+         Dict[str, float]: A dictionary containing the overall, format, and accuracy rewards.
+     """
+     conversations: list = parse_dialog(predict_str)
++    if os.environ.get("VILASR_PROMPT_MODE") == "direct":
++        # one-word mode: reward = accuracy only; "format" just logs whether the reply was one short answer
++        reply = re.sub(r"<\|im_end\|>|<\|endoftext\|>", "", conversations[-1]['content']).strip()
++        accuracy = 1.0 if normalize_pixelproof_answer(reply) == normalize_pixelproof_answer(ground_truth) else 0.0
++        format = 1.0 if len(reply.split()) <= 3 else 0.0
++        return {"overall": accuracy, "format": format, "accuracy": accuracy, "reflection": 0.0,
++                f"{data_type}_accuracy": accuracy, f"{data_type}_format": format}
+     format, reflection = format_reward(conversations)
+     accuracy = accuracy_reward(conversations[-1]['content'], ground_truth, question_type)
+     print(f"Question Type: {question_type}, Format: {format}, Accuracy: {accuracy}")
+diff --git a/verl/workers/fsdp_workers.py b/verl/workers/fsdp_workers.py
+index 666797b..753de5f 100644
+--- a/verl/workers/fsdp_workers.py
++++ b/verl/workers/fsdp_workers.py
+@@ -73,7 +73,11 @@ class FSDPWorker(Worker):
+         self.role = role
+ 
+         if not dist.is_initialized():
+-            dist.init_process_group(backend="nccl")
++            # timeout for every collective (barriers, all-gathers); torch's default 600 s can expire
++            # on a CPU-starved node while rank 0 loads the model on CPU (VILASR_DIST_TIMEOUT)
++            import datetime, os
++            dist.init_process_group(backend="nccl", timeout=datetime.timedelta(
++                seconds=int(os.environ.get("VILASR_DIST_TIMEOUT", 600))))
+ 
+         self._is_actor = self.role in ["actor", "actor_rollout", "actor_rollout_ref"]
+         self._is_critic = self.role == "critic"
+diff --git a/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd_video.py b/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd_video.py
+index c42b70d..a600a4f 100644
+--- a/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd_video.py
++++ b/verl/workers/rollout/vllm_rollout/vllm_rollout_spmd_video.py
+@@ -342,6 +342,15 @@ class vLLMRollout(BaseRollout):
+         vllm_init_kwargs = {}
+         if config.limit_images > 0:
+             vllm_init_kwargs = {"limit_mm_per_prompt": {"image": config.limit_images}}
++        # Optional per-image pixel cap for vLLM's processor (VILASR_ROLLOUT_MAX_PIXELS, set by
++        # train_grpo_pixelproof.sh to data.max_pixels). Rollout images are already resized to
++        # data.max_pixels by the dataset, so this changes nothing the model sees; it only stops
++        # vLLM's memory profiling from building a worst-case dummy prompt of limit_images images
++        # at the checkpoint's preprocessor max_pixels (12845056 -> ~754K tokens), which took
++        # ~85 s on one cluster and hung for 30+ min on another. Unset = original behaviour.
++        rollout_max_pixels = os.environ.get("VILASR_ROLLOUT_MAX_PIXELS")
++        if rollout_max_pixels:
++            vllm_init_kwargs["mm_processor_kwargs"] = {"max_pixels": int(rollout_max_pixels), "min_pixels": 3136}
+ 
+         self.inference_engine = LLM(
+             model=model_path,
+@@ -867,6 +876,7 @@ class vLLMRollout(BaseRollout):
+         model_inputs = []
+         multi_turn_mask = []
+         # sequence_ids = []
++        n_overflow_trimmed = 0
+         for idx, prompt_len in enumerate(valid_prompt_len):
+             inputs = self.processor(text=sequences[idx], 
+                                     images=image_inputs[idx], 
+@@ -874,6 +884,27 @@ class vLLMRollout(BaseRollout):
+                                     # padding='max_length',                   # ['longest', 'max_length', 'do_not_pad']
+                                     # max_length=self.config.prompt_length + self.config.response_length,
+                                     return_tensors="pt")                    # for transformers
++            # A long multi-turn trajectory can cross prompt+response_length in the middle of an image's
++            # tokens: the window then holds fewer complete images than are attached, and the asserts
++            # below fail. Keep only images whose <|vision_end|> lies inside the window and cut the text
++            # just before the first dropped image; the sample then ends without a final answer (scored
++            # like any other truncated response). Images inside the window are untouched.
++            limit = int(prompt_len) + self.config.response_length
++            ends = (inputs['input_ids'][0] == 151653).nonzero().flatten()
++            n_keep = int((ends < limit).sum())
++            if n_keep < len(image_inputs[idx]):
++                cut, pos = -1, 0
++                for _ in range(n_keep + 1):            # position of the (n_keep+1)-th image in the text
++                    cut = sequences[idx].find("<|vision_start|>", pos)
++                    pos = cut + 1
++                assert cut >= 0, f"overflow trim: image placeholder not found at batch index {idx}"
++                sequences[idx] = sequences[idx][:cut]
++                image_inputs[idx] = image_inputs[idx][:n_keep]
++                non_tensor_batch["raw_prompt_ids"][idx] = self.tokenizer.encode(
++                    sequences[idx], add_special_tokens=False)[:limit]
++                n_overflow_trimmed += 1
++                inputs = self.processor(text=sequences[idx], images=image_inputs[idx],
++                                        add_special_tokens=False, return_tensors="pt")
+             new_position_ids = get_rope_index(
+                 self.processor,
+                 input_ids=inputs['input_ids'][0],
+@@ -905,6 +936,8 @@ class vLLMRollout(BaseRollout):
+             inputs.pop('attention_mask')
+             model_inputs.append(dict(inputs))               # convert transformers.feature_extraction_utils.BatchFeature to dict
+ 
++        if n_overflow_trimmed:
++            print(f"Overflow trim: dropped trailing images from {n_overflow_trimmed} sample(s) that exceeded prompt+response_length")
+         print("Response Ids: ", [len(x) for x in response_ids])
+         for idx, x in enumerate(response_ids):
+             if len(x) > self.config.response_length:

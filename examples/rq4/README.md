@@ -19,6 +19,7 @@ Qwen3.8-27B are split across several GPUs automatically.
 | `pixelproof_sft/` | Data preparation, training, held-out evaluation, the 15 benchmark scripts, and scoring |
 | `external/` | The questions of the five existing datasets used for comparison, converted to multiple choice; images are fetched from the original datasets |
 | `run.sh` | One entry point for each step |
+| `grpo/` | The changes to ViLaSR used for reinforcement learning (Sec. L.10) and the package versions of its environment |
 
 | Split | Held-out worlds |
 | --- | --- |
@@ -27,8 +28,6 @@ Qwen3.8-27B are split across several GPUs automatically.
 | `lopo_<profile>` | Every world from one discovery profile (nine splits, one per profile) |
 | `baseline_msi`, `baseline_cosyn`, `baseline_blind_biased`, `baseline_blind_biased_algo` | The 45 held-out worlds of `main_seed42`, with training on existing datasets instead (below) |
 | `section3_seed42`, `section3_seed101`, `section3_seed102`, `section3_seed103` | 50 worlds from model-feedback-steered discovery (§4.5), drawn with each seed; training and test questions both come from that experiment |
-
-The reinforcement-learning runs are not included yet.
 
 ## Install
 
@@ -131,3 +130,85 @@ off for every benchmark except MathVista, as in the paper.
 `score` reports one score per benchmark and their mean. DocVQA uses ANLS. V* counts only
 questions that both the scored model and the reference model answered in a parseable
 form; run the base model on V* first and pass its file as `--vstar-reference`.
+
+## Reinforcement learning
+
+The GRPO runs (Sec. L.10) train Qwen2.5-VL-7B-Instruct with the reinforcement-learning
+trainer of [ViLaSR](https://github.com/AntResearchNLP/ViLaSR), which builds on
+[EasyR1](https://github.com/hiyouga/EasyR1) and [verl](https://github.com/volcengine/verl).
+`grpo/vilasr_pixelproof.patch` adds what PixelProof needs to ViLaSR at commit `61669c0`:
+
+- a `pixelproof` question type. The question is passed through unchanged, since it already
+  says how to answer, and the reward scores the text inside `<answer></answer>` by exact
+  match after normalizing case and punctuation: 0.5 for a correct answer, plus 0.5 if the
+  response also follows ViLaSR's reasoning-then-answer format;
+- a text-only mode (`MODE=text`): one reasoning generation per question, without ViLaSR's
+  drawing tools. This is the mode used in the paper;
+- `train/rl/train_grpo_pixelproof.sh`, the launch script, with options for 40 GB GPUs;
+- `eval/vilasr_backend.py` and `eval/eval_pixelproof_textmode.py`, for evaluating the
+  resulting checkpoints.
+
+Set up ViLaSR in its own environment (Python 3.10; `grpo/requirements_vilasr.txt` lists the
+exact package versions, plus flash-attn 2.7.4.post1):
+
+```bash
+git clone https://github.com/AntResearchNLP/ViLaSR && cd ViLaSR
+git checkout 61669c0 && git apply /path/to/examples/rq4/grpo/vilasr_pixelproof.patch
+pip install -r /path/to/examples/rq4/grpo/requirements_vilasr.txt
+```
+
+Convert the training and held-out questions to ViLaSR's format, from `examples/rq4` with
+the questions prepared as above:
+
+```bash
+uv run --extra finetune python -m pixelproof_sft.vilasr_data \
+  --split splits/main_seed42.json --out-dir data/vilasr
+```
+
+Then train from the ViLaSR checkout. The paper's runs used six 80 GB A100s:
+
+```bash
+MODE=text MODEL=Qwen/Qwen2.5-VL-7B-Instruct DATA_DIR=/path/to/examples/rq4/data/vilasr \
+SAVE_DIR=/path/to/grpo NGPU=6 MAX_PIXELS=401408 KEEP_EXPANDABLE_SEGMENTS=0 SAVE_FREQ=25 \
+bash train/rl/train_grpo_pixelproof.sh
+python utils/model_merger.py --local_dir /path/to/grpo/global_step_1000/actor
+```
+
+The remaining settings (learning rate 1e-6, 8 rollouts per question at temperature 1.0,
+responses of up to 4,096 tokens, no KL penalty) come from ViLaSR's `train/rl/config_grpo.yaml`
+and the launch script, whose header lists the other options. One epoch is 1,156 steps; the
+paper evaluates the checkpoint at step 1,000. `utils/model_merger.py` (part of ViLaSR) writes
+that checkpoint in Hugging Face format to `global_step_1000/actor/huggingface`.
+
+For GRPO after SFT, first train `configs/train_qwen2_5_vl_7b.yaml` with
+`configs/prompt_qwen2_5_vl.yaml` as for the other models, merge the adapter into the base
+model, and pass the merged directory as `MODEL`, with `MAX_STEPS=500`; the paper evaluates
+the checkpoint at step 500:
+
+```bash
+uv run --extra finetune python -m pixelproof_sft.merge_adapter --base Qwen/Qwen2.5-VL-7B-Instruct \
+  --adapter runs/qwen2_5_vl_7b-main/adapter_final --out runs/qwen2_5_vl_7b-main/merged
+```
+
+All four models in the comparison (base, SFT, GRPO, SFT then GRPO) are evaluated the same way:
+one-word answers with the usual prompt, sampled at temperature 0.75, averaged over seeds 1, 2
+and 3. For the SFT model pass `--adapter`; for the GRPO checkpoints pass the converted
+checkpoint as `--base`:
+
+```bash
+for seed in 1 2 3; do
+  uv run --extra finetune bash examples/rq4/run.sh eval --split splits/main_seed42.json \
+    --base /path/to/grpo/global_step_1000/actor/huggingface \
+    --prompt-config configs/prompt_qwen2_5_vl.yaml --batch-size 8 --max-pixels 401408 \
+    --temperature 0.75 --seed $seed --out results/grpo_heldout_seed$seed.jsonl
+done
+```
+
+The external benchmarks use `bench` as for the other models, with `BATCH_SIZE=8` and images at
+full resolution.
+
+The patch also contains what is needed to evaluate checkpoints with ViLaSR's own reasoning
+format, which the paper does not use: `eval/eval_pixelproof_textmode.py` or ViLaSR's
+`eval/infer.py --dataset pixelproof` on `data/vilasr/pixelproof.json`, graded with
+`python -m pixelproof_sft.vilasr_grade`, and `BENCH_BACKEND=vilasr` for the benchmark scripts
+(see `pixelproof_sft/benchmarks/bench_common.py`).

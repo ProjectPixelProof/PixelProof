@@ -71,6 +71,13 @@ def main() -> None:
     ap.add_argument("--pool", default=str(DEFAULT_POOL_DIR),
                     help="question cache written by `python -m pixelproof_sft.data prepare`")
     ap.add_argument("--batch-size", type=int, default=4)
+    ap.add_argument("--max-pixels", type=int, default=None,
+                    help="cap the image size for Qwen-VL processors (401408 for Qwen2.5-VL-7B)")
+    ap.add_argument("--temperature", type=float, default=None,
+                    help="sample at this temperature (top_p 0.9) instead of the config's greedy "
+                         "decoding; the reinforcement-learning comparison uses 0.75")
+    ap.add_argument("--seed", type=int, default=None,
+                    help="override the config's seed, for independent sampled repeats")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", required=True, help="output JSONL (one graded row per question)")
     ap.add_argument("--option-shuffle-seed", type=int, default=None,
@@ -92,8 +99,9 @@ def main() -> None:
     from PIL import Image
     from transformers import AutoModelForImageTextToText, AutoProcessor, set_seed
 
-    set_seed(eval_cfg["runtime"]["seed"])
-    processor = AutoProcessor.from_pretrained(args.base)
+    set_seed(args.seed if args.seed is not None else eval_cfg["runtime"]["seed"])
+    processor = AutoProcessor.from_pretrained(
+        args.base, **({"max_pixels": args.max_pixels} if args.max_pixels else {}))
     if processor.tokenizer.pad_token is None:
         processor.tokenizer.pad_token = processor.tokenizer.eos_token
     processor.tokenizer.padding_side = eval_cfg["generation"]["padding_side"]
@@ -111,6 +119,8 @@ def main() -> None:
 
     gen_kwargs = {"max_new_tokens": eval_cfg["generation"]["max_new_tokens"],
                   "do_sample": eval_cfg["generation"]["do_sample"]}
+    if args.temperature is not None:
+        gen_kwargs.update(do_sample=True, temperature=args.temperature, top_p=0.9)  # top_p as in ViLaSR's eval
     bs = args.batch_size
     graded = []
     t_start = time.time()
