@@ -1,0 +1,15 @@
+# Prompt and decoding for Gemma 4 (12B and 31B): held-out evaluation and training.
+# {question} and {options} are filled in per question.
+prompt:
+  template: |-
+    {question}
+    Respond with ONLY one word from these options: {options}. Do not explain.
+  options_join: ", "
+
+generation:
+  max_new_tokens: 20
+  do_sample: false
+  padding_side: left
+
+runtime:
+  seed: 42

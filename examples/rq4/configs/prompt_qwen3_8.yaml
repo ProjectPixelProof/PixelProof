@@ -1,0 +1,17 @@
+# Prompt and decoding for Qwen3.8-27B: held-out evaluation and training.
+# Same prompt as Gemma 4; thinking is turned off through the chat template.
+prompt:
+  template: |-
+    {question}
+    Respond with ONLY one word from these options: {options}. Do not explain.
+  options_join: ", "
+  chat_template_kwargs:
+    enable_thinking: false
+
+generation:
+  max_new_tokens: 20
+  do_sample: false
+  padding_side: left
+
+runtime:
+  seed: 42

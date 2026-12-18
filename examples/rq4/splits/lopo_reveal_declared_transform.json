@@ -1,0 +1,3183 @@
+{
+ "name": "lopo_reveal_declared_transform",
+ "description": "Leave-one-profile-out: every world from the reveal_declared_transform profile is held out.",
+ "seed": null,
+ "train_tasks": [
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "constellation_polygon_sides"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "vanishing_point_selection"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "concentric_ring_count"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "mirror_symmetry"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "texture_flow_orientation"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "border_breach_direction"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "star_rotational_order"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "symmetry_axis_selection"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "center_surround"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "largest_void_marker"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "constellation_trace_letter"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "circumcenter_marker_selection"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "radial_spoke_count"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "enclosed_cavity_area"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "radial_density_regime"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "negative_space_cavity"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "texture_energy_silhouette"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "global_elongation_axis"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "contour_notch_direction"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "dot_loop_topology"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "contour_closure"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "proximity_cluster_count"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "dotcloud_centroid_marker"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "dot_lattice_regularity"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "constellation_interior_dot"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "occluded_continuation"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "polygon_sharpest_corner"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "dashed_contour_shape"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "density_gradient_direction"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "enclosed_hole_count"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "convex_hull_vertex_count"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "enclosed_region_marker"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "radial_convergence"
+  },
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "concyclic_consistency"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_orientation_color"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_arrow_heading"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "disk_spacing_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_size_color"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "halo_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "triangle_apex_angle_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "line_weight_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_signed_offset"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "count_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "dash_duty_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "collinearity_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "arc_sweep_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_anchor_distance"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "grid_cell_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_aspect_color"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_dual_binding"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "segment_betweenness_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "attributed_graph_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "bow_sagitta_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_scatter_scope"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "seam_patch_completion"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "track_fraction_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "sequence_order_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "orbital_count_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "correspondence_partition_color"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "polygon_side_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "under_curve_area"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "steeper_than_reference"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "mass_offset_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "threshold_red_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "sum_height_color_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "trace_cross_pair"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "steeper_chord_color"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "steepest_rise"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "nearest_square_aspect"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "peak_count_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "runlength_color_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "band_containment_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "projected_reach_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "more_collinear_color"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "thickest_stroke"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "tightest_arc"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "widest_pair"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "triangle_perimeter_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "rectangle_area_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "gauge_needle_nearest"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "interval_overlap_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "taller_than_reference"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "errorbar_center_offset_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "bicolored_rank_reversal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "mean_height_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "cloud_trend_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "lever_torque_balance"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "trace_amplitude_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "longest_stroke"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "mean_elevation_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "pie_sector_fraction"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "widest_gap"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "angle_guide_nearest"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "centroid_anchor_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "diag_distance_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "fill_fraction_argmax"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "closest_color_pair"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_fork_tines"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_stove_burners"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "bias_stop_sign_sides"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_spider_legs"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_slanting_rain"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_liquid_level"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_pizza_whole"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_piano_keys"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_ladybug_spots"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_segment_digits"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_dartboard_sectors"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_star_tips"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_rainbow_bands"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_floor_planks"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_snowman_balls"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_plate_roundness"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "dash_count_ring_oddball"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "bar_circle_overlap_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "proximity_pair_oddball"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_disk_radius_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_orientation_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "curved_stroke_oddball"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "fill_ratio_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_bar_thickness_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_height_order_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "unique_vertex_count_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "conjunction_quadrant_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "hollow_cavity_quadrant"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "eccentric_dot_oddball"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "contour_match_clutter_sector"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "convexity_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_size_relation_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_symmetry_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "enclosed_hole_match_quadrant"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "gap_match_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "orientation_match_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "collinear_dot_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "proximity_quadrant_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_spread_search"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "closed_contour_quadrant"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_atomic_change"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_first_revisit"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_floor_counter"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_threshold_onset"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_fifo_queue"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_motion_reversal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_carry_chain"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_gap_extremum"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_slot_accumulator"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_grid_toggles"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_rendezvous"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_bounce_register"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_phase_rotation"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_region_tenancy"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_hold_streak"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_peak_distance"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_machine_register"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_trajectory_coverage"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_edge_latch"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_entry_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_scale_register"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_conditional_register"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_travel_distance"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_balance_returns"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_lifo_stack"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_visible_swaps"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_max_dwell"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_first_region_entry"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_ring_rotate"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_half_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "enclosed_holes"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "region_contact_degree"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "adjacent_regions"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "sealed_hole_select"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "separating_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "figure_signature_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "nesting_depth_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "gate_opens_pocket"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "shared_white_region"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "loop_separation"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "hole_count_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "maze_path_panels"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "link_cut_connectivity"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "contained_loop_select"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "cycle_membership"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "enclosure_depth_compare"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "piece_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "bridge_cut_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "longest_shared_boundary"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "curve_loop_crossings"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "independent_cycles"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "cut_point_selection"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "median_terminal_on_path"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "geodesic_nearest_terminal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "path_crossings_over_guide"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "route_component_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "fork_branch_marker_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "count_between_on_path"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "network_trace_connectivity"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "farthest_terminal_on_path"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "trace_longer_route"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "dot_on_colored_route"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "terminals_before_checkpoint"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "count_markers_before_terminal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "fork_branch_length"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "path_bend_comparison"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "reachable_terminal_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "path_fold_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "last_colored_marker_on_route"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "multipart_halo_binding_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_arc_curvature_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "metric_constellation_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_endpoint_count_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_nearest_partner_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "corner_turn_profile_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_gap_direction_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "fraction_denominator_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "cyclic_landmark_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_graph_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_aperture_signature"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "color_bound_pattern_count_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_collinearity_signature_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "seam_connector_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "delaunay_face_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "nested_shell_order_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_divider_side_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "convex_hull_membership_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_crossing_degree_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "interval_center_offset"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "histogram_skew_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "rank_shift_binding"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "enclosed_void_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "checkpoint_range_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "marker_spacing_variation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "fraction_ratio_layout"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "diagonal_crossing_binding"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "middle_rank_checkpoint"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "baseline_crossing_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "disk_bar_clearance"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "integrated_curve_area"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "arc_sweep_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "heatmap_column_reversal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "box_whisker_asymmetry"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "notch_depth_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "silhouette_boundary_density"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "trace_reversal_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "hull_fill_ratio_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "euler_characteristic_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "bilateral_balance_compare"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "calibration_residual_extreme"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "adjacent_heat_contrast"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "bubble_threshold_marker"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "band_checkpoint_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "compass_north_prior"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "chest_drawer_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "solar_blue_planet_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "tricolor_flag_bands"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "traffic_lamp_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "planet_moon_binding"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "star_point_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "week_planner_columns"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "house_window_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "paperclip_loop_state"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "rainbow_middle_band_color"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "bowling_ball_hole_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "pencil_tip_state"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "pacman_facing_direction"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "stop_sign_sides"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "piano_bracketed_key_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "checkerboard_columns"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "checkerboard_weave_field"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "biconnected_dot_constellation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "cavity_connectivity"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "diagonal_texture_rhythm"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "euler_thread_network"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "thickness_peak_silhouette"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "circular_flow_coherence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "mirror_axis_constellation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "fragmented_contour_closure"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "parallel_rail_constellation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "barred_path_continuation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "translated_motif_constellation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "constellation_outline"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "central_symmetry_field"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "lattice_phase_field"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "vanishing_point_convergence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "unique_spacing_constellation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "parallel_sides_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "network_hub_panel"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "inversion_parity_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "bilateral_symmetry_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "equidistant_hub_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "guided_orientation_count_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "curvature_reversal_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "concyclic_marker_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "interior_marker_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "reference_contour_clutter_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "collinear_triple_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "cyclic_gap_alternation_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "enclosed_hole_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "cyclic_color_pair_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "reference_attribute_conjunction_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "orientation_consensus_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "vertical_alignment_pair_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "closed_contour_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_two_step_echo"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_direction_turns"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "ordered_region_entry"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "lagged_leader_state"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "synchronized_state_pair"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_position_alignment"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_derangement_checkpoint"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_handoff_recipient"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "grid_toggle_state"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "rarest_state_occupant"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_motion_concordance"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_path_length"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "token_swap_destination"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_alternation_track"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_pattern_match"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_rank_inversion"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "first_state_reentry"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_run_persistence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_stability_onset"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_palindrome_tile"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_histogram_signature"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "finite_state_replay"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "checkpoint_state_delta"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_transition_echo"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_change_parity"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_cohort_stability"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_coverage_race"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_change_load_peak"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_terminal_mode"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_motion_lag"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "enclosure_depth_match"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "contour_closure_selection"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "red_component_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "multi_boundary_face_marker"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "loop_multiplicity_link"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "euler_trail_selection"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "bipartite_network_selection"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "face_separation_pair"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "marked_bridge_survivor"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "blocked_junction_terminal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "junction_arm_count_selection"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "route_distance_terminal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "corridor_trace_membership"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "directed_route_reachability"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "ringed_trace_checkpoint_order"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "trace_island_winding"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "colored_route_intermediate"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "junction_branch_turn_choice"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "marked_junction_parity"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "first_fork_terminal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "route_hop_depth"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "braided_trace_terminal_identity"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "die_center_pip"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "button_hole_count"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "stair_step_rise_break"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "dial_scale_direction"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "balance_pan_low_side"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "face_mouth_bulge"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "shadow_sun_side"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "door_handle_hinge_side"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "butterfly_spot_symmetry"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "bicycle_wheel_size"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "target_band_count"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "compass_needle_heading"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "lane_gap_leader"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "mirror_twin_chirality"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "snowflake_arm_count"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "paddock_gate_gap"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "balloon_string_detached"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "rainbow_band_order"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "wind_flags_same_side"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "jar_fill_conservation"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "envelope_stamp_corner"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "hillside_post_upright"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "keyboard_black_group"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "unpaired_mirror_dot"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "texture_orientation_patch"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "cloud_elongation_axis"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "stroke_axis_convergence"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "rotation_order"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "negative_space_reach"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "occluded_curve_correspondence"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "loop_nesting_depth"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "broken_ring_completion"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "similarity_grouping_axis"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "proximity_group_count"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "lattice_vacancy_line"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "loop_shortcut_dot"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "net_reaches_more_pads"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "pipe_fewer_corners"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "cord_middle_bead"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "transit_fewest_changes"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "route_required_node"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "chain_free_ring"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "hub_clockwise_wire"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "corridor_farther_room"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "wire_halfway_dot"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "ladder_descent_terminal"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "pipe_bottleneck_tank"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "oneway_reachable_tank"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "pipe_turn_handedness"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "panel_occluded_terminal"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "wire_underpass_count"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "pipe_sharpest_bend"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "strand_more_ends"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "route_first_checkpoint"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "crease_fold_symbol_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "row_column_tally_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "composite_layer_complement_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "chiral_twin_slot_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "hinge_chain_joint_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "share_wheel_sector_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "key_socket_fit_assignment"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "nested_frame_depth_glyph_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "flip_stack_shade_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "skyline_motif_window_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "overlay_registration_slot_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "polyomino_rotation_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "constellation_landmark_transfer"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "unit_rescaled_bar_value_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "mirror_axis_partner_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "plate_count_signature_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "rubber_rail_interval_transfer"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "stencil_cell_color_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "pour_area_conservation_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "zoom_window_pointer_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "ring_cut_code_transfer"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "wire_bend_bead_spacing_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "weave_strand_pair"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "hinge_node_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "chain_interlock_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "loop_depth_duel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "door_merge_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "piece_hole_signature"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "gap_seal_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "wall_neighbor_duel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "same_room_pair"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "common_loop_pair"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "loop_free_panel_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "cut_link_partition"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "broken_ring_reach"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "taut_cord_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "one_stroke_trace"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "dead_end_wall_rooms"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "wall_hop_nearest"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "hub_removal_piece_count"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "sealed_cavity_census"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "cut_curve_split_pick"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "occluded_rod_join_panel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "pipe_path_panel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "flag_rank_accord_panel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "chiral_match_panel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "proportion_tick_rail"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "complement_tile_grid"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "shelf_insert_shift"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "push_cart_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "compare_swap_network"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "key_gate_transit"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "ladder_swap_descent"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "recolour_rule_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "stack_op_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "state_machine_tape_run"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "grid_line_ops"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "box_nesting_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "focus_shift_tally"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "undo_history_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "deflector_drop_route"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "attribute_overwrite_match"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "priority_serve_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "rotor_switch_relay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "count_out_elimination_ring"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "carry_counter_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "macro_expansion_walk"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "barrier_track_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "egocentric_turn_walk"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "deal_collect_shuffle"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "pour_transfer_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "slide_blank_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "mirror_axis_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "shadow_span_rank"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "spacing_evenness_lane"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "rise_chain_reference"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "trace_crossing_band"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "decade_step_count"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "even_split_fraction"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "running_total_crossing"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "undershoot_gap_rank"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "interval_sum_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "window_overlap_total"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "peak_to_trough_drop"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "moment_arm_balance"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "stack_relay_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "panel_scale_units"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "earliest_qualified_peak"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "alternating_bracket_winner"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "common_cover_cells"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "peak_overlap_depth"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "vernier_tick_alignment"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "unit_cut_remainder"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "gap_fit_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "dial_zero_offset"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "pair_sum_reference"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "uneven_scale_readout"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_correspondence",
+   "candidate_id": "ribbon_seam_completion"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_correspondence",
+   "candidate_id": "constellation_landmark_transfer"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_correspondence",
+   "candidate_id": "socket_partner_tag_transfer"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_correspondence",
+   "candidate_id": "normalized_bar_profile"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_correspondence",
+   "candidate_id": "wire_port_completion"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "ternary_balance_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "scatter_centroid_target"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "paired_point_displacement"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "interval_overlap_degree"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "trend_target_first"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "paired_panel_rank_rise"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "paired_segment_slope_gain"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "histogram_half_mass_first"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "band_run_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "route_detour_ratio"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "pareto_bubble_area_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "normalized_midpoint_marker"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "rank_flow_crossing_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "interval_benchmark_narrowest"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "trace_crossing_count_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "histogram_mean_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "vector_projection_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "trace_excursion_span"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "convex_hull_fill_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "scatter_correlation_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "clover_leaf_lobes"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "crossbuck_board_alignment"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "snowman_body_sections"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "card_suit_color_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "bias_bicycle_wheels"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "rainbow_outer_band_color"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "bias_radiation_blades"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "bias_rainbow_bands"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "thermometer_bulb_edge"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "chair_floor_supports"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "capital_e_spine_side"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "bias_blue_planet_orbit"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "playing_card_center_pips"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "traffic_signal_top_color"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "speaker_sound_wave_side"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "mug_handle_side_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "tangent_field_center"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "voronoi_territory_compare"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "constellation_cycle_count"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "paired_constellation_chirality"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "convex_layer_survivor"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "striped_gap_contour"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "mosaic_void_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "fragmented_ring_center"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "white_corridor_connectivity"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "minimal_network_topology"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "lattice_phase_components"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "broken_rhythm_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "quarter_turn_board_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "xor_stencil_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "even_parity_board_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "directed_bead_sequence_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "clear_sightline_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "ripple_carry_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "conditional_skip_program"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "circular_roster_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "debounced_signal_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "vessel_pour_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "rising_edge_counter_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "state_table_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "compass_turn_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "conditional_transfer_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "hysteresis_switch_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "prefix_flip_stack"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_topology",
+   "candidate_id": "cycle_hitting_station"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_topology",
+   "candidate_id": "cycle_closing_proposal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_topology",
+   "candidate_id": "cycle_vertex_residue_panel"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_topology",
+   "candidate_id": "balanced_cut_station"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_topology",
+   "candidate_id": "loop_pair_separation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_tracing",
+   "candidate_id": "well_nested_trace"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_tracing",
+   "candidate_id": "junction_hop_terminal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_tracing",
+   "candidate_id": "route_center_checkpoint"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_tracing",
+   "candidate_id": "two_speed_rendezvous_checkpoint"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "double_fold_punch_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "latin_grid_completion_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "cube_net_opposite_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "oriented_plate_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "edge_clue_assembly_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "grid_vector_transfer_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "reciprocal_fraction_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "projective_frame_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "rhythm_gap_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "network_station_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "skyline_matrix_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "region_membership_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "transpose_xor_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "hole_incidence_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "landmark_board_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "middle_timepoint_peak"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "vector_dot_product_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "trapezoid_auc_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "midpoint_chord_residual"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "trajectory_directness_ratio"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "boxplot_dual_asymmetry"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "largest_step_drop"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "heatmap_center_edge_contrast"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "histogram_moment_mode_gap"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "trimmed_range_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "triangle_area_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "rightmost_target_crossing"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "slopegraph_rank_gain"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "interval_midpoint_marker"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "donut_entropy_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "stacked_share_gain"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "longest_band_streak"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "matrix_determinant_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "histogram_halfmass_crossing"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "group_centroid_separation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "widest_checkpoint_spread"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "difference_in_differences_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "rank_inversion_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "recycling_flow_consistency_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "e_glyph_shortest_arm_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "usb_left_terminal_shape_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "stop_sign_side_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "percent_dot_side_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "magnifier_handle_side_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "thermometer_bulb_label_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "next_track_triangle_bar_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "battery_polarity_plate_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "snowman_largest_tier_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "clock_numeral_winding_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "face_bilateral_eye_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "map_pin_tip_direction_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "qr_finder_corner_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "padlock_shackle_closure_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "qwerty_right_neighbor_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "signal_red_slot_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "eight_hole_prior_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "power_ring_gap_prior_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "sim_cut_corner_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "fork_prong_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "die_net_opposite_prior_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "music_staff_line_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "card_rank_pip_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "rainbow_between_band_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "envelope_flap_direction_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "translation_mode_constellation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "fragmented_circle_center"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "dot_field_arrow_target"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "minimum_tree_junction"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "constellation_scale_center"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "principal_axis_constellation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "affine_lattice_vacancy"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "rotational_symmetry_order"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "orientation_flow_center"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "rubber_band_constellation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "paired_dot_focus"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "rotational_orbit_completion"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "proximity_bridge_articulation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "constellation_reflection_axis"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "minimum_enclosing_center"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "loop_closing_trace"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "convex_boundary_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "shared_transversal_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "enclosed_cell_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "embedded_contour_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "equal_angular_spacing_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "repeated_block_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "ordered_checkpoint_path_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "straight_continuation_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "triangle_bar_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "single_cycle_network_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "alternating_color_ring_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "connected_terminals_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "equal_pip_pairs_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "balanced_brackets_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "alphabetic_comparator_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "rotor_switch_walk"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "capacity_pour_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "deferred_toggle_pulse"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "dial_program_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "synchronous_neighbor_lamps"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "checkpoint_lamp_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "cube_orientation_rolls"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "cursor_write_replay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "paired_inventory_depletion"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "conditional_custody_relay"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "nested_carrier_exchange"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "identity_flip_tally"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "controlled_lamp_circuit"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "bulk_color_rewrite"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "common_loop_junctions"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "room_pairing_doors"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "marked_link_detour_two"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "chamber_door_cycle"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "euler_components_holes"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "balanced_link_cut"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "marked_junction_articulation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "alternating_link_route"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "shared_hole_island"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "three_marker_gate_merge"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "one_hole_per_island"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "odd_cycle_network"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "single_stroke_network"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "all_junction_cycle"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "marker_region_partition"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "paired_disjoint_routes"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "four_link_terminal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "unique_visit_terminal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "two_shortest_routes_terminal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "alternating_link_terminal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "route_midpoint_marker"
+  }
+ ],
+ "n_train_examples": 26468,
+ "test_tasks": [
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "column_integral_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "mirror_xor_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "parity_deinterlace_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "texture_variance_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "binocular_consensus_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "ensemble_average_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "bitplane_glyph_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "quad_derotate_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "checker_phase_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "key_xor_null_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "lowpass_icon_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "salt_pepper_median_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "chroma_difference_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "skewness_letter_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "row_scroll_rectify_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "column_key_shift_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "value_modulo_band"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "diagonal_transpose_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "centro_rotate_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "gradient_flatten_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "quad_phase_decimate_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "separable_backplane_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "panel_collate_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "frontal_anamorph_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "polar_unwrap_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "column_bend_rectify_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "rectified_quadrilateral_emblem"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "rotational_blur_emblem"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "spiral_scan_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "complementary_stencil_symbol"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "fold_overlay_symbol"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "mosaic_tile_reassembly"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "transpose_overlay_symbol"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "chromatic_register_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "concentric_ring_restore"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "delta_integrated_emblem"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "second_difference_triptych"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "serpentine_scan_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "polyphase_quilt_restore"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "adjacent_difference_emblem"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "morton_raster_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "quadrant_turn_restore"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "interleaved_column_symbol"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "bandlimited_blur_icon"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "median_rank_filter_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "checkerboard_polarity_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "registered_difference_glyph"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "phase_slip_raster_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "directional_sweep_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "polar_band_unwrap_symbol"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "block_majority_coarsen_reveal"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "speckle_disparity_reveal"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "clamp_span_intersect_reveal"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "mirror_fold_defect_reveal"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "interleaved_sheet_extract"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "notch_tile_derotate"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "column_settle_reveal"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "legend_expand_reveal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_declared_transform",
+   "candidate_id": "center_tab_tile_assembly"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_declared_transform",
+   "candidate_id": "double_unfold_reveal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_declared_transform",
+   "candidate_id": "paired_luminance_decode"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_declared_transform",
+   "candidate_id": "halftone_blur_reveal"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_declared_transform",
+   "candidate_id": "keystone_window_rectify"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "polar_annulus_reference_match"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "unequal_grid_rectification_glyph"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "corner_pin_perspective_glyph"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "two_tap_deblur_reference"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "quadrant_card_reassembly_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "quincunx_parity_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "half_turn_subtraction_glyph"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "seeded_floodfill_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "runlength_strip_expansion_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "chromatic_consensus_registration"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "paired_mosaic_change_symbol"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "phase_keyed_decimation_glyph"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "hinge_fold_overlap_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "edge_coded_mosaic_reassembly"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "calibrated_motion_blur_symbol"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "plus_stencil_erosion_symbol"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "row_column_color_unmask"
+  }
+ ],
+ "n_test_examples": 2974
+}

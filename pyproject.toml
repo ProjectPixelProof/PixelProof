@@ -14,6 +14,16 @@ dependencies = ["numpy>=1.26", "pillow>=10.4", "tqdm>=4.66"]
 
 [project.optional-dependencies]
 runner = ["harbor==0.1.44"]
+# Fine-tuning experiment (examples/rq4); needs a CUDA GPU.
+finetune = [
+    "accelerate>=1.14",
+    "datasets>=5.0",
+    "huggingface-hub>=1.29",
+    "peft>=0.20",
+    "pyyaml>=6.0",
+    "torch>=2.13",
+    "transformers>=5.14.1",
+]
 
 [dependency-groups]
 dev = ["pytest>=9.1.1", "ruff>=0.8"]

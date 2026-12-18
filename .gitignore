@@ -20,3 +20,7 @@ dist/
 
 # Archive integrity metadata is generated, not source.
 /RELEASE_SHA256.json
+
+# Fine-tuning experiment: downloaded question cache and benchmark results.
+examples/rq4/data/
+examples/rq4/results/

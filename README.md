@@ -48,9 +48,11 @@ pixels alone.
 | Profile-steered generation | §4.1 | [`examples/rq1`](examples/rq1/README.md) |
 | Spatially-steered generation | §4.2 | [`examples/rq2`](examples/rq2/README.md) |
 | Model-feedback-steered generation | §4.5 | [`examples/rq3`](examples/rq3/README.md) |
+| Training on generated questions | §4.7 | [`examples/rq4`](examples/rq4/README.md) |
 
 Presets are included for Codex, Claude Code, and OpenCode (through OpenRouter). The
-fine-tuning pipeline (§4.7) is [not included](examples/rq4/README.md).
+fine-tuning experiment needs a CUDA GPU and its own `finetune` extra; see its
+walkthrough.
 
 ## Run your first example
 
