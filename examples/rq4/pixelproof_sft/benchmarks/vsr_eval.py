@@ -16,9 +16,9 @@ result.
 
 --config selects the VSR paper's two train/test split protocols: "random"
 (iid) or "zeroshot" (test concept combinations never seen in train, a
-harder generalization probe). Neither overlaps with paper_mainline.
+harder generalization probe). Neither overlaps with the PixelProof training data.
 
-Unlike MathVista/BlindTest/PuzzleVQA, this HF dataset does NOT embed images -
+Unlike MathVista/VLMsAreBlind/PuzzleVQA, this HF dataset does NOT embed images -
 `image` is just a COCO filename; the actual pixels have to be fetched from
 `image_link` (images.cocodataset.org) at eval time. That's a real reliability
 tradeoff versus the other benchmarks here: this one depends on a live network

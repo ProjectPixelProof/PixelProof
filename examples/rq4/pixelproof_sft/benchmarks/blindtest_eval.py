@@ -1,13 +1,13 @@
 #!/usr/bin/env python
-"""Evaluate a base or LoRA-adapted checkpoint on BlindTest (all 7 tasks from
+"""Evaluate a base or LoRA-adapted checkpoint on VLMsAreBlind (all 7 tasks from
 "Vision Language Models are Blind", arXiv 2407.06581), via the clean HF
 dataset release XAI/vlmsareblind (8,016 examples, columns: task/image/prompt/
 groundtruth/metadata).
 
 Downstream-transfer check, same purpose as mathvista_eval.py: none of these
-images/prompts overlap with paper_mainline, so this tests whether our
+images/prompts overlap with the PixelProof training data, so this tests whether our
 fine-tuning helps or hurts on a completely different visual-reasoning
-distribution. Every BlindTest prompt already tells the model its expected
+distribution. Every VLMsAreBlind prompt already tells the model its expected
 answer format (e.g. "in curly brackets e.g. {3}", "(row,column)", "Yes/No"),
 so grading is a small set of format-aware extractors keyed off the HF `task`
 label, grouped into 4 families: integer count, yes/no, single letter, and
@@ -137,7 +137,7 @@ def grade(task: str, raw: str, gt: str) -> tuple[str | None, bool, str]:
     if task in PAIR_TASKS:
         pred, ok = grade_pair(raw, gt)
         return pred, ok, "pair"
-    raise ValueError(f"unknown BlindTest task {task!r}")
+    raise ValueError(f"unknown VLMsAreBlind task {task!r}")
 
 
 def main() -> None:
@@ -147,7 +147,7 @@ def main() -> None:
     ap.add_argument("--base", default="google/gemma-4-12B-it")
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--max-new-tokens", type=int, default=32,
-                     help="all BlindTest prompts ask for a short formatted answer, "
+                     help="all VLMsAreBlind prompts ask for a short formatted answer, "
                           "unlike MathVista's occasional need for computation")
     ap.add_argument("--disable-thinking", action="store_true",
                      help="pass enable_thinking=False to the chat template - needed for "
@@ -155,13 +155,13 @@ def main() -> None:
                           "blows past a terse max-new-tokens budget before any answer")
     ap.add_argument("--prefill-mode", choices=["prompt", "task"], default="prompt",
                      help="'prompt' (default): prefill the format each prompt wording asks for; "
-                          "'task': legacy one-prefill-per-task behavior used by runs before 2026-10-01")
+                          "'task': older one-prefill-per-task behavior")
     ap.add_argument("--only-changed-prefill", action="store_true",
                      help="evaluate only items whose prefill differs between 'prompt' and 'task' "
-                          "mode (to patch legacy results); output idx = original dataset index")
+                          "mode (to update results made in 'task' mode); output idx = original dataset index")
     ap.add_argument("--control", type=int, default=0,
                      help="with --only-changed-prefill: also run N random unchanged items as a "
-                          "determinism check against the legacy results")
+                          "determinism check against earlier results")
     ap.add_argument("--no-prefill", action="store_true",
                      help="generate freely instead of forcing the answer's opening '{'/'(' - "
                           "pair with a large --max-new-tokens so reasoning isn't truncated")
@@ -207,13 +207,13 @@ def main() -> None:
             keep.extend(idxs[: args.per_task_limit])
         keep.sort()
         ds = ds.select(keep)
-    print(f"{len(ds)} BlindTest examples")
+    print(f"{len(ds)} VLMsAreBlind examples")
 
     model, processor = load_model_and_processor(args.base, args.adapter)
 
     records = [{
         # with --only-changed-prefill idx is the original dataset index so the
-        # rows can be spliced into full legacy result files
+        # rows can be spliced into full result files
         "idx": dataset_idx[i] if args.only_changed_prefill else i,
         "dataset_idx": dataset_idx[i],
         "task": r["task"],
@@ -258,7 +258,7 @@ def main() -> None:
 
     a, n, c, pf = acc(graded)
     label = f"checkpoint {args.adapter}" if args.adapter else f"base model {args.base}"
-    print(f"\n=== BlindTest: {label}")
+    print(f"\n=== VLMsAreBlind: {label}")
     print(f"accuracy: {a:.1%}  ({c}/{n}, parse-fail {pf})\n")
 
     by_task = defaultdict(list)

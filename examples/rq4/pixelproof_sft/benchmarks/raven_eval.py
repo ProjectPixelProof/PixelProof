@@ -51,16 +51,10 @@ def compose(panels: list[Image.Image], choices: list[Image.Image]) -> Image.Imag
     """3x3 context grid (blank '?' in the missing cell) stacked above a
     labeled row of len(choices) lettered choice panels.
 
-    Bug fix (2026-09-11): the canvas used to be sized to grid_w alone
-    (enough for the 3-column context grid), but the choices row below it
-    needs room for all len(choices) panels side by side, which for RAVEN/PGM's
-    8 choices is much wider than 3 columns. Choices beyond the 3rd were
-    silently pasted outside the canvas and dropped by Pillow - the model was
-    only ever shown choices A-C, never D-H, while the prompt and grading both
-    still treated all 8 letters as visible options. canvas_w now takes
-    whichever row (grid or choices) is wider, and the context grid is
-    centered within it so it isn't stuck at the left edge of a much wider
-    canvas.
+    The canvas is as wide as the wider of the two rows: RAVEN/PGM's 8 choices
+    side by side are much wider than the 3-column context grid, and sizing
+    the canvas to the grid alone would crop away choices D-H. The context
+    grid is centered above the choices row.
     """
     grid_w = 3 * PANEL + 4 * PAD
     grid_h = 3 * PANEL + 4 * PAD

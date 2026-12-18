@@ -66,7 +66,9 @@ def main() -> None:
     from bench_common import load_model_and_processor, run_batched
     from datasets import load_dataset
 
-    ds = load_dataset("anvo25/vlms-are-biased", split="main")
+    # v1 of the dataset (before the November 2026 v2 update), as used for the paper's results
+    ds = load_dataset("anvo25/vlms-are-biased", split="main",
+                      revision="3761f9fd7163577534a7816c8bc1004035f2e2a0")
     if args.limit:
         ds = ds.select(range(min(args.limit, len(ds))))
     print(f"{len(ds)} vlms-are-biased examples")

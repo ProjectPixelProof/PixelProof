@@ -1,0 +1,196 @@
+{
+ "name": "baseline_msi",
+ "description": "Comparison run: train on MSI (Multi-modal Self-Instruct charts and tables) instead of generated questions; evaluate on the 45 held-out worlds of main_seed42.",
+ "seed": 42,
+ "pool": "section1",
+ "train_tasks": [
+  {
+   "pool": "external",
+   "source": "msi"
+  }
+ ],
+ "test_tasks": [
+  {
+   "campaign_id": "deepseek_0731_reveal_global_rerun_001_reveal_global_structure",
+   "candidate_id": "vanishing_point_selection"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_correspondence",
+   "candidate_id": "polygon_side_correspondence"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_measurement",
+   "candidate_id": "steeper_than_reference"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_prior_conflict",
+   "candidate_id": "prior_pizza_whole"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_reveal_declared_transform",
+   "candidate_id": "salt_pepper_median_reveal"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_search",
+   "candidate_id": "reference_bar_thickness_match"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_state_tracking",
+   "candidate_id": "state_lifo_stack"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_topology",
+   "candidate_id": "bridge_cut_count"
+  },
+  {
+   "campaign_id": "deepseek_v4_flash_0731_paper_6h_001_tracing",
+   "candidate_id": "median_terminal_on_path"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "colored_endpoint_count_correspondence"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "interval_center_offset"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "house_window_count"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "chromatic_register_reveal"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "mirror_axis_constellation"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_search",
+   "candidate_id": "equidistant_hub_panel_search"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "state_transition_echo"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_topology",
+   "candidate_id": "contour_closure_selection"
+  },
+  {
+   "campaign_id": "luna_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "marked_junction_parity"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_prior_conflict",
+   "candidate_id": "rainbow_band_order"
+  },
+  {
+   "campaign_id": "opus5_paper_completion_6h_003_reveal_declared_transform",
+   "candidate_id": "speckle_disparity_reveal"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_reveal_global_structure",
+   "candidate_id": "similarity_grouping_axis"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave1_6h_002_tracing",
+   "candidate_id": "pipe_turn_handedness"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_correspondence",
+   "candidate_id": "row_column_tally_binding"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave2_6h_002_topology",
+   "candidate_id": "weave_strand_pair"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_search",
+   "candidate_id": "occluded_rod_join_panel"
+  },
+  {
+   "campaign_id": "opus5_paper_recovery_wave3_6h_002_state_tracking",
+   "candidate_id": "stack_op_replay"
+  },
+  {
+   "campaign_id": "opus5_paper_wave1_6h_001_measurement",
+   "candidate_id": "undershoot_gap_rank"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_correspondence",
+   "candidate_id": "wire_port_completion"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_measurement",
+   "candidate_id": "scatter_correlation_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_prior_conflict",
+   "candidate_id": "clover_leaf_lobes"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_declared_transform",
+   "candidate_id": "keystone_window_rectify"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_reveal_global_structure",
+   "candidate_id": "paired_constellation_chirality"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_search",
+   "candidate_id": "clear_sightline_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_state_tracking",
+   "candidate_id": "prefix_flip_stack"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_topology",
+   "candidate_id": "loop_pair_separation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_001_tracing",
+   "candidate_id": "two_speed_rendezvous_checkpoint"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_correspondence",
+   "candidate_id": "oriented_plate_correspondence"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_measurement",
+   "candidate_id": "donut_entropy_leader"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_prior_conflict",
+   "candidate_id": "power_ring_gap_prior_conflict"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_declared_transform",
+   "candidate_id": "runlength_strip_expansion_arrow"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_reveal_global_structure",
+   "candidate_id": "translation_mode_constellation"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_search",
+   "candidate_id": "equal_pip_pairs_search"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_state_tracking",
+   "candidate_id": "identity_flip_tally"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_topology",
+   "candidate_id": "balanced_link_cut"
+  },
+  {
+   "campaign_id": "sol_paper_mainline_6h_max_001_tracing",
+   "candidate_id": "alternating_link_terminal"
+  }
+ ],
+ "n_train_examples": 27762,
+ "n_test_examples": 1691
+}

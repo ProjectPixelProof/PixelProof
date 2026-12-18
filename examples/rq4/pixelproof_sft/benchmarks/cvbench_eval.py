@@ -6,7 +6,7 @@ Omni3D): Cambrian-1's vision-centric benchmark, covering 2D object counting
 
 Downstream-transfer check, same purpose as the other bench scripts here -
 the real-photo counterpart to our synthetic counting/spatial tasks
-(paper_mainline's Olympic Counting, Nested Squares, etc. and BlindTest's
+(PixelProof's Olympic Counting, Nested Squares, etc. and VLMsAreBlind's
 equivalents). Unlike blink_eval.py's IQ_Test subtask, CV-Bench's `choices`
 are real content strings (e.g. actual counts, actual object names), so
 grading matches choice TEXT via extract_answer rather than by letter -

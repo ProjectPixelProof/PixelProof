@@ -14,9 +14,10 @@ Qwen3.8-27B are split across several GPUs automatically.
 
 | Path | Contents |
 | --- | --- |
-| `splits/` | The held-in and held-out worlds of each experiment (below), plus `tasks.json`, the ordered question ids of every world |
+| `splits/` | The held-in and held-out worlds of each experiment (below), plus `tasks.json` and `tasks_section3.json`, the ordered question ids of every world |
 | `configs/` | The LoRA recipe for each model (`train_*.yaml`) and the prompt and decoding settings shared by training and evaluation (`prompt_*.yaml`) |
 | `pixelproof_sft/` | Data preparation, training, held-out evaluation, the 15 benchmark scripts, and scoring |
+| `external/` | The questions of the five existing datasets used for comparison, converted to multiple choice; images are fetched from the original datasets |
 | `run.sh` | One entry point for each step |
 
 | Split | Held-out worlds |
@@ -24,9 +25,10 @@ Qwen3.8-27B are split across several GPUs automatically.
 | `main_seed42` | 45 worlds drawn with seed 42; used for the main results, the data-size runs and the answer-order runs |
 | `main_seed101`, `main_seed102`, `main_seed103` | The main split re-drawn with another seed |
 | `lopo_<profile>` | Every world from one discovery profile (nine splits, one per profile) |
+| `baseline_msi`, `baseline_cosyn`, `baseline_blind_biased`, `baseline_blind_biased_algo` | The 45 held-out worlds of `main_seed42`, with training on existing datasets instead (below) |
+| `section3_seed42`, `section3_seed101`, `section3_seed102`, `section3_seed103` | 50 worlds from model-feedback-steered discovery (§4.5), drawn with each seed; training and test questions both come from that experiment |
 
-Fine-tuning on the external comparison datasets and the reinforcement-learning runs are
-not included yet.
+The reinforcement-learning runs are not included yet.
 
 ## Install
 
@@ -40,16 +42,24 @@ All `run.sh` paths below are relative to `examples/rq4`.
 
 ## Prepare the questions
 
-The questions and images are downloaded once from the generated-question dataset on the
-Hugging Face Hub. Pass its id with `--dataset`:
+The questions and images are downloaded once from the Hugging Face Hub. Pass the id of
+the generated-question dataset with `--dataset`; the `section3_*` splits always use the
+public [PixelProof-Difficulty-Feedback](https://huggingface.co/datasets/PixelProof/PixelProof-Difficulty-Feedback)
+dataset:
 
 ```bash
 uv run --extra finetune bash examples/rq4/run.sh prepare --dataset <hf-dataset-id>
 ```
 
-This keeps only the questions the split files use (29,442) and writes them to
-`examples/rq4/data/pool/`, which git ignores. Add `--revision <commit>` to pin a dataset
-version.
+This keeps only the questions the split files use (29,442 from `--dataset` and 79,419
+section-3 questions) and writes them to `examples/rq4/data/pool/`, which git ignores. Add
+`--revision <commit>` to pin a version of `--dataset`. Without `--dataset`, only the
+section-3 questions are downloaded.
+
+The `baseline_*` splits also fetch images from the original datasets: VLMs Are Blind,
+VLMs Are Biased (v1), AlgoPuzzleVQA, Multi-modal Self-Instruct (about 3 GB) and
+CoSyn-400K (about 68 GB, since its images are spread across the whole dataset). Leave
+them out with `--splits` if you do not need them.
 
 ## Train and evaluate one model
 
@@ -77,9 +87,26 @@ Each experiment reuses the recipe with one change, passed to `train`:
 | Other held-out worlds | `--split splits/main_seed101.json` (or 102, 103); evaluate on the same split |
 | Leave one profile out | `--split splits/lopo_<profile>.json`; evaluate on the same split |
 | Data size | `--max-train-examples 2646` (or 5292, 18900; omit for all 27,196) with `--gradient-accumulation-steps 16` |
-| Answer order | `--option-shuffle-seed 43`; pass the same `--option-shuffle-seed 43` to `eval` |
+| Answer order | `--option-shuffle-seed 43`; pass the same `--option-shuffle-seed 43` to `eval` (Gemma 4 12B: with `--gradient-accumulation-steps 16`) |
+| Existing datasets instead of generated questions | `--split splits/baseline_msi.json`; `--split splits/baseline_cosyn.json`, `splits/baseline_blind_biased.json` or `splits/baseline_blind_biased_algo.json` with `--gradient-accumulation-steps 16`; evaluate on `splits/main_seed42.json` |
+| Model-feedback-steered worlds | `--split splits/section3_seed42.json` (or 101, 102, 103) with `--max-train-examples 32560`; evaluate on the same split |
 
 Give each run its own `--output-dir`.
+
+Gemma 4 31B and Qwen3.8-27B used the recipe's 8 accumulation steps for every
+experiment. These Gemma 4 12B runs used 16 instead: `main_seed102`, `main_seed103`,
+the answer-order run, the leave-one-profile-out splits, the data-size runs and the `baseline_cosyn`,
+`baseline_blind_biased` and `baseline_blind_biased_algo` runs. For the repeated
+leave-one-profile-out runs with other training seeds, copy the config, set both
+`training.seed` and `data.shuffle_seed` to the new seed (43, 44, 45 or 46), and pass
+`--gradient-accumulation-steps 16`.
+
+`eval` uses `--batch-size 4` by default; most results in the paper were evaluated with
+`--batch-size 8`. Greedy outputs can change slightly with batch size because of padding.
+
+The `baseline_blind_biased` and `baseline_blind_biased_algo` training sets are the
+questions of the VLMs Are Blind, VLMs Are Biased and AlgoPuzzleVQA benchmarks themselves,
+so those benchmarks are not held out for these runs.
 
 ## External benchmarks
 

@@ -4,11 +4,11 @@
 forms, reports, tables - with free-form extractive questions).
 
 This is a deliberately distant downstream-transfer probe compared to the rest
-of this suite (BlindTest/MathVista/PuzzleVQA/AlgoPuzzleVQA/CLEVR/RAVEN/PGM/
-BLINK): those are all synthetic renders in paper_mainline's own visual family
+of this suite (VLMsAreBlind/MathVista/PuzzleVQA/AlgoPuzzleVQA/CLEVR/RAVEN/PGM/
+BLINK): those are all synthetic renders in PixelProof's own visual family
 (abstract shapes, patterns, geometric diagrams). DocVQA needs reading real
 embedded text off a real scanned page and extracting a short answer span -
-a skill paper_mainline's SFT data never touches at all, so this is a good
+a skill PixelProof's SFT data never touches at all, so this is a good
 place to look for "SFT doesn't transfer" rather than "SFT transfers less."
 
 Each question ships multiple annotator-written acceptable answers (the

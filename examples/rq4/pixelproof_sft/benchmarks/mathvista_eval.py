@@ -2,7 +2,7 @@
 """Evaluate a base or LoRA-adapted checkpoint on MathVista testmini (public,
 answer-bearing split, 1000 examples: AI4Math/MathVista on HuggingFace).
 
-Downstream-transfer check: this benchmark has nothing to do with paper_mainline
+Downstream-transfer check: this benchmark has nothing to do with the PixelProof training data
 and was never seen in training, so it tests whether fine-tuning on our narrow
 task helped or hurt general visual-math reasoning. Uses MathVista's own
 pre-formatted `query` field as the prompt (matches the published eval
@@ -125,9 +125,9 @@ def main() -> None:
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--max-new-tokens", type=int, default=768,
                      help="MathVista questions often need multi-step chain-of-thought "
-                          "before the final answer, unlike paper_mainline's terse "
+                          "before the final answer, unlike PixelProof's terse "
                           "single-token answers; a smoke test at 256 truncated mid-reasoning "
-                          "and measured 33% accuracy on 6 examples vs 50% at 768")
+                          "and measured 33%% accuracy on 6 examples vs 50%% at 768")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()

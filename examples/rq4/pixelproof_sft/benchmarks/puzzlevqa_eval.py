@@ -5,7 +5,7 @@ over color/shape/size/number - "what's the missing piece", 4-option
 multiple choice).
 
 Downstream-transfer check, same purpose as mathvista_eval.py/blindtest_
-eval.py, but closer in genre to paper_mainline/BlindTest than MathVista:
+eval.py, but closer in genre to PixelProof/VLMsAreBlind than MathVista:
 synthetic renders (not real photos), precise single-word/number answers
 from a fixed candidate set, no multi-step written reasoning required. Useful
 as a same-domain-family control alongside MathVista's cross-domain result -

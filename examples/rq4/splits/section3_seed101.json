@@ -1,0 +1,1332 @@
+{
+ "name": "section3_seed101",
+ "pool": "section3",
+ "seed": 101,
+ "description": "Model-feedback-steered (section 3) worlds, held-out worlds drawn with seed 101. The paper's runs cap training at 32,560 questions (--max-train-examples 32560).",
+ "train_tasks": [
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "coupled_pair_transition",
+   "index_key": "train/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/coupled_pair_transition"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "division_fraction_correspondence",
+   "index_key": "train/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/division_fraction_correspondence"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "intervention_rule_flip",
+   "index_key": "train/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/intervention_rule_flip"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "partial_sum_ratio_correspondence",
+   "index_key": "train/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/partial_sum_ratio_correspondence"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "rank_slot_binding",
+   "index_key": "train/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/rank_slot_binding"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "segment_ratio_correspondence",
+   "index_key": "train/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/segment_ratio_correspondence"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "gateway_ladder_reach",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/gateway_ladder_reach"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "iterated_cell_relay",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/iterated_cell_relay"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "neighbourhood_parity_cascade",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/neighbourhood_parity_cascade"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "normalized_pan_average",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/normalized_pan_average"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "rotated_glyph_match",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/rotated_glyph_match"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "row_zoned_cascade",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/row_zoned_cascade"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "s_curve_port_link",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/s_curve_port_link"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "tabbed_partner_match",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/tabbed_partner_match"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "trajectory_flip_parity",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/trajectory_flip_parity"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "twin_withdrawal_equality",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/twin_withdrawal_equality"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "weighted_pan_balance",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/weighted_pan_balance"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "withdrawn_pivot_symmetry",
+   "index_key": "train/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/withdrawn_pivot_symmetry"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "additive_span_balance",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/additive_span_balance"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "binary_lamp_gate_process",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/binary_lamp_gate_process"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "conditional_bay_latch",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/conditional_bay_latch"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "conditional_nose_reversal",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/conditional_nose_reversal"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "crossview_partner_agreement",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/crossview_partner_agreement"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "crossview_transform_check",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/crossview_transform_check"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "double_hinge_stamp",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/double_hinge_stamp"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "edge_cut_resilience",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/edge_cut_resilience"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "euler_trail_connectivity",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/euler_trail_connectivity"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "finite_state_lookup_automaton",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/finite_state_lookup_automaton"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "gated_motion_collision",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/gated_motion_collision"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "keyed_column_weave",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/keyed_column_weave"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "lifo_stack_process",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/lifo_stack_process"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "moving_cursor_register",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/moving_cursor_register"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "paired_motion_collision",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/paired_motion_collision"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "quarter_turn_target_intervention",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/quarter_turn_target_intervention"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "reflect_turn_stamp",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/reflect_turn_stamp"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "right_triangle_bar_relation",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/right_triangle_bar_relation"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "serial_axis_reflection",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/serial_axis_reflection"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "tri_view_rule_binding",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/tri_view_rule_binding"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "vertex_route_resilience",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/vertex_route_resilience"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "weighted_pivot_balance",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/weighted_pivot_balance"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "binary_pair_correspondence",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/binary_pair_correspondence"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "conditional_permutation_tape",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/conditional_permutation_tape"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_branch_readout",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_branch_readout"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_hinge_proximity",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_hinge_proximity"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_tray_transfer",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_tray_transfer"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "critical_gate_connectivity",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/critical_gate_connectivity"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "double_key_badge_relay",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/double_key_badge_relay"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "dual_register_branch",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/dual_register_branch"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "geometric_agreement_product",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/geometric_agreement_product"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "keyed_grid_intersection",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/keyed_grid_intersection"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "lifo_stack_rewrite",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/lifo_stack_rewrite"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "moment_balance_board",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/moment_balance_board"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "moving_frame_rebase",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/moving_frame_rebase"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "paired_badge_rank_join",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/paired_badge_rank_join"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "scaled_vector_dock",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/scaled_vector_dock"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "state_ledger_trace",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/state_ledger_trace"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "two_center_turn_locator",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/two_center_turn_locator"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "wall_face_connectivity",
+   "index_key": "train/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/wall_face_connectivity"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "barred_holder_binding",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/barred_holder_binding"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "breach_relevel_depth",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/breach_relevel_depth"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "content_addressed_swaps",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/content_addressed_swaps"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "culprit_column_tally",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/culprit_column_tally"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "dispatch_head_shuffle",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/dispatch_head_shuffle"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "doorway_region_pairing",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/doorway_region_pairing"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "exclusive_fit_binding",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/exclusive_fit_binding"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "handed_relay_transport",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/handed_relay_transport"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "ledge_shade_reveal",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/ledge_shade_reveal"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "midturn_stance_recovery",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/midturn_stance_recovery"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "moment_balance_beam",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/moment_balance_beam"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "rotor_grid_exit",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/rotor_grid_exit"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "shared_circuit_pair",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/shared_circuit_pair"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "sole_circuit_room",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/sole_circuit_room"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "sole_passage_gateway",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/sole_passage_gateway"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "structure_twin_binding",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/structure_twin_binding"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "unit_rod_ratio_match",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/unit_rod_ratio_match"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "abductive_gate_selection",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/abductive_gate_selection"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "chain_link_interlock",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/chain_link_interlock"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "counterfactual_trace_divergence",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/counterfactual_trace_divergence"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "deflector_flip_counterfactual",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/deflector_flip_counterfactual"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "exclusion_matching_binding",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/exclusion_matching_binding"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "fold_quadrant_punch_probe",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/fold_quadrant_punch_probe"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "isometry_transfer_corner",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/isometry_transfer_corner"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "nested_loop_depth_probe",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/nested_loop_depth_probe"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "pivotal_vote_counterfactual",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/pivotal_vote_counterfactual"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "rewriting_tape_walk",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/rewriting_tape_walk"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "rotation_center_recovery",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/rotation_center_recovery"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "sealed_room_shared_region",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/sealed_room_shared_region"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "signed_run_crossing",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/signed_run_crossing"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "state_indexed_rule_table",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/state_indexed_rule_table"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "synchronous_ring_rewrite",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/synchronous_ring_rewrite"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "token_exchange_valuation",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/token_exchange_valuation"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "two_hop_attribute_relay",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/two_hop_attribute_relay"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "unit_rate_ledger",
+   "index_key": "train/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/unit_rate_ledger"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "alternating_shared_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/alternating_shared_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "batch_exchange_pouch",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/batch_exchange_pouch"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "board_then_token_flip",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/board_then_token_flip"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "chained_exchange_ledger",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/chained_exchange_ledger"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "conditional_badge_membership",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/conditional_badge_membership"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "conditional_handoff_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/conditional_handoff_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "control_selected_donor_registry",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/control_selected_donor_registry"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_patch_search",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_patch_search"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "crosskey_membership_registry",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/crosskey_membership_registry"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "cyclic_rim_splice",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/cyclic_rim_splice"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "directional_value_transfer",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/directional_value_transfer"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "edge_rolling_stamp",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/edge_rolling_stamp"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "frozen_sample_patch",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/frozen_sample_patch"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "hidden_symmetry_composition",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/hidden_symmetry_composition"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "hinged_cube_net",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/hinged_cube_net"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "layered_link_union",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/layered_link_union"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "masked_cause_contingency",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/masked_cause_contingency"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "odd_link_network",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/odd_link_network"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "offset_fold_punch",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/offset_fold_punch"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "ordered_oblique_reflections",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/ordered_oblique_reflections"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "paired_stock_orders",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/paired_stock_orders"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "parity_wall_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/parity_wall_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "portal_quotient_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/portal_quotient_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "projective_window_transfer",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/projective_window_transfer"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "register_match_rotation_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/register_match_rotation_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "register_swap_queue_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/register_swap_queue_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "released_clamp_circuit",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/released_clamp_circuit"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "renamed_switchboards",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/renamed_switchboards"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "residual_bundle_orders",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/residual_bundle_orders"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "rewriting_turn_queue_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/rewriting_turn_queue_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "rim_glued_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/rim_glued_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "shuffled_membership_registry",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/shuffled_membership_registry"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "simultaneous_flip_rounds",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/simultaneous_flip_rounds"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "stable_disturbance_search",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/stable_disturbance_search"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "transferred_socket_clamp",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/transferred_socket_clamp"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "turn_flip_escape",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/turn_flip_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "twisted_rim_cover",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/twisted_rim_cover"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "badge_twin_rebinding",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/badge_twin_rebinding"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "card_swap_tilewalk",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/card_swap_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "competing_rate_bounds",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/competing_rate_bounds"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "composed_frame_transfer",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/composed_frame_transfer"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "converted_bottleneck_capacity",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/converted_bottleneck_capacity"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_branch_swap",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_branch_swap"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_card_patch",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_card_patch"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_event_splice",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_event_splice"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_provenance_rewire",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_provenance_rewire"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_shield_choice",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_shield_choice"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "coupled_recipe_frontier",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/coupled_recipe_frontier"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "cross_coupled_tilewalk",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/cross_coupled_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "cross_field_badge_splice",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/cross_field_badge_splice"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "cross_field_badge_xor",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/cross_field_badge_xor"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "cut_link_connected_pair",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/cut_link_connected_pair"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "entailed_balance_invariant",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/entailed_balance_invariant"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "folded_flap_hole_recovery",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/folded_flap_hole_recovery"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "intervened_signal_cascade",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/intervened_signal_cascade"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "junction_contagion_seam_connectivity",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/junction_contagion_seam_connectivity"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "merged_load_feasibility",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/merged_load_feasibility"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "portal_glued_connectivity",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/portal_glued_connectivity"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "reciprocal_badge_crossmatch",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/reciprocal_badge_crossmatch"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "reciprocal_selector_braid",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/reciprocal_selector_braid"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "relative_turn_tilewalk",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/relative_turn_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "reversing_arrow_tilewalk",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/reversing_arrow_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "shuffled_record_swap_audit",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/shuffled_record_swap_audit"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "single_break_seam_resilience",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/single_break_seam_resilience"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "single_flip_seam_resilience",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/single_flip_seam_resilience"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "single_junction_seam_resilience",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/single_junction_seam_resilience"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "skipped_stack_transfer",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/skipped_stack_transfer"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "transported_baseline_shear",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/transported_baseline_shear"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "transported_one_side_fold",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/transported_one_side_fold"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "transported_pivot_turn",
+   "index_key": "train/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/transported_pivot_turn"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "ambiguous_bijection_backbone",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/ambiguous_bijection_backbone"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "balanced_bundle_equations",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/balanced_bundle_equations"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "bridge_cut_connectivity",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/bridge_cut_connectivity"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "carried_pin_landing",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/carried_pin_landing"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_mediator_transplant",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_mediator_transplant"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_provenance_mosaic",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_provenance_mosaic"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_reconvergent_lattice",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_reconvergent_lattice"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_rescue_lock",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_rescue_lock"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_unmasking_switch",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_unmasking_switch"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterturn_rendezvous",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterturn_rendezvous"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "coupled_ledger_invariant",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/coupled_ledger_invariant"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "crosskey_pair_consensus",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/crosskey_pair_consensus"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "flip_cancel_stacks",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/flip_cancel_stacks"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "fold_turn_landing",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/fold_turn_landing"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "folded_compass_binding",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/folded_compass_binding"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "forced_bijection_matrix",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/forced_bijection_matrix"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "lever_arm_calibration",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/lever_arm_calibration"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "locked_pair_bijection",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/locked_pair_bijection"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "ordinal_mass_guarantee",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/ordinal_mass_guarantee"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "reciprocal_route_race",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/reciprocal_route_race"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "selective_fold_landing",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/selective_fold_landing"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "triplet_socket_closure",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/triplet_socket_closure"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "twin_flip_relay",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/twin_flip_relay"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "twin_read_relay",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/twin_read_relay"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "twin_swap_relay",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/twin_swap_relay"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "affine_catchup_threshold",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/affine_catchup_threshold"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "bivariate_mixer_network",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/bivariate_mixer_network"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "conjunctive_pair_address",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/conjunctive_pair_address"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "corner_keyed_tile_cycle",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/corner_keyed_tile_cycle"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_edge_clamp",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_edge_clamp"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_logic_override",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_logic_override"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_mode_transfer",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_mode_transfer"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_pair_cancellation",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_pair_cancellation"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "coupled_matching_loops",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/coupled_matching_loops"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "coupled_transition_table",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/coupled_transition_table"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "disjoint_portal_linkage",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/disjoint_portal_linkage"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "dual_key_crossindex",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/dual_key_crossindex"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "flip_splice_tile_deck",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/flip_splice_tile_deck"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "global_compatibility_matching",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/global_compatibility_matching"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "hinged_chain_turns",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/hinged_chain_turns"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "local_frame_transform_relay",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/local_frame_transform_relay"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "mirror_copy_closure",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/mirror_copy_closure"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "mutual_key_agreement",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/mutual_key_agreement"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "pair_rewrite_cursor_machine",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/pair_rewrite_cursor_machine"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "permuted_lever_totals",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/permuted_lever_totals"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "read_flip_tape_walker",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/read_flip_tape_walker"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "scale_equation_inference",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/scale_equation_inference"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "simultaneous_neighbor_rewrite",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/simultaneous_neighbor_rewrite"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "single_fault_portal_exit",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/single_fault_portal_exit"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "two_relation_alignment",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/two_relation_alignment"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "unavoidable_portal_gate",
+   "index_key": "train/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/unavoidable_portal_gate"
+  }
+ ],
+ "n_train_examples": 63318,
+ "test_tasks": [
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "cascade_replacement_transition",
+   "index_key": "test_seed101/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/cascade_replacement_transition"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "keyed_rank_binding",
+   "index_key": "test_seed101/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/keyed_rank_binding"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "riffle_rank_binding",
+   "index_key": "test_seed101/deepseek0731_s3_fh_contractfix_6h_002_b_frontier_hard_b/riffle_rank_binding"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "chimeric_code_binding",
+   "index_key": "test_seed101/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/chimeric_code_binding"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "concentration_dominance_ratio",
+   "index_key": "test_seed101/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/concentration_dominance_ratio"
+  },
+  {
+   "campaign_id": "deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a",
+   "candidate_id": "dihedral_composed_match",
+   "index_key": "test_seed101/deepseek0731_s3_frontier_hard_paired_6h_001_a_frontier_hard_a/dihedral_composed_match"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "fractional_pin_alignment",
+   "index_key": "test_seed101/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/fractional_pin_alignment"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "mirror_slide_stamp",
+   "index_key": "test_seed101/luna_max_s3_frontier_hard_6h_007_a_frontier_hard_a/mirror_slide_stamp"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "color_residual_compare",
+   "index_key": "test_seed101/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/color_residual_compare"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_queue_insertion",
+   "index_key": "test_seed101/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_queue_insertion"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "pivot_frame_motion",
+   "index_key": "test_seed101/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/pivot_frame_motion"
+  },
+  {
+   "campaign_id": "luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "ratio_bottleneck_compare",
+   "index_key": "test_seed101/luna_max_s3_frontier_hard_6h_007_b_frontier_hard_b/ratio_bottleneck_compare"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "even_split_shelf",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/even_split_shelf"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "pivot_merge_centre",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/pivot_merge_centre"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "rung_removal_replay",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/rung_removal_replay"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a",
+   "candidate_id": "unvisited_state_row",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_a_frontier_hard_a/unvisited_state_row"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "circuit_return_disk",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/circuit_return_disk"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "head_walk_rule_tape",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/head_walk_rule_tape"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "pan_balance_makeweight",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/pan_balance_makeweight"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "recolor_shift_register",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/recolor_shift_register"
+  },
+  {
+   "campaign_id": "opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b",
+   "candidate_id": "socket_fit_admission_binding",
+   "index_key": "test_seed101/opus5_s3_fh_contractfix_6h_002_b_frontier_hard_b/socket_fit_admission_binding"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "conditioned_probe_patch",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/conditioned_probe_patch"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "exclusive_chip_assignment",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/exclusive_chip_assignment"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "flexible_stock_orders",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/flexible_stock_orders"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "linked_register_rotation_escape",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/linked_register_rotation_escape"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "paired_control_badge_registry",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/paired_control_badge_registry"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "path_specific_splice",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/path_specific_splice"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "shared_stock_orders",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_a_frontier_hard_a/shared_stock_orders"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "balanced_symbol_weights",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/balanced_symbol_weights"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "conjugated_frame_move",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/conjugated_frame_move"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_dependency_prune",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_dependency_prune"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "cross_splice_tilewalk",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/cross_splice_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "directed_inequality_consequence",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/directed_inequality_consequence"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "dual_key_badge_join",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/dual_key_badge_join"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "mode_switch_tilewalk",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/mode_switch_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "snapshot_copy_tilewalk",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/snapshot_copy_tilewalk"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "transported_glide_reflection",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/transported_glide_reflection"
+  },
+  {
+   "campaign_id": "sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "twisted_seam_components",
+   "index_key": "test_seed101/sol_high_s3_frontier_hard_6h_007_b_frontier_hard_b/twisted_seam_components"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "counterfactual_gate_cascade",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/counterfactual_gate_cascade"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "flip_turn_revisit",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/flip_turn_revisit"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "reciprocal_route_deadline",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/reciprocal_route_deadline"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "socket_fusion_components",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/socket_fusion_components"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "socket_weave_terminal",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/socket_weave_terminal"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a",
+   "candidate_id": "twin_copy_relay",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_a_frontier_hard_a/twin_copy_relay"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "affine_order_comparison",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/affine_order_comparison"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_effect_selection",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_effect_selection"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "counterfactual_swap_network",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/counterfactual_swap_network"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "keyed_access_closure",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/keyed_access_closure"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "landmark_transform_relay",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/landmark_transform_relay"
+  },
+  {
+   "campaign_id": "sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b",
+   "candidate_id": "piecewise_barycentric_relay",
+   "index_key": "test_seed101/sol_max_s3_frontier_hard_6h_007_b_frontier_hard_b/piecewise_barycentric_relay"
+  }
+ ],
+ "n_test_examples": 250
+}

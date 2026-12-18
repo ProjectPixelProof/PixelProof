@@ -9,7 +9,7 @@ deliberately require outside/commonsense knowledge beyond what's visible in
 the image, not just object recognition (e.g. "who married a person with a
 sign like the one next to the chocolate sign?" - needs to recognize a visual
 cue AND reason about world knowledge from it). Distinct axis from every
-other benchmark in this suite: this probes whether SFT on paper_mainline's
+other benchmark in this suite: this probes whether SFT on PixelProof's
 synthetic diagram-reasoning data helps, hurts, or is neutral for real-world
 knowledge-grounded reasoning, which is about as far from synthetic-diagram
 territory as GQA/DocVQA/vlms-are-biased already are.

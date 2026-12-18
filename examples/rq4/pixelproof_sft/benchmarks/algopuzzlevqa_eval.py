@@ -8,7 +8,7 @@ Downstream-transfer check, same purpose as puzzlevqa_eval.py and the closest
 sibling to it (same lab, same synthetic-render + fixed-candidate-list
 format), but a distinct puzzle domain (algorithmic reasoning over structured
 objects rather than abstract color/shape patterns) - a second, independent
-data point on "does the skill transfer within paper_mainline's own genre of
+data point on "does the skill transfer within PixelProof's own genre of
 synthetic precise-answer puzzles."
 """
 
